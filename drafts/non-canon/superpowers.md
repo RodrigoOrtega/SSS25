@@ -3,6 +3,19 @@
 
 > This file is non-canon. None of this is intended for the main story.
 > Developed collaboratively, one character at a time.
+> Alex has an entry at the bottom — see Framework Rules for what the swap does to powers.
+
+---
+
+## Framework Rules
+
+> Established 2026-08-22. Governs all entries, including ones written before this section.
+
+**Powers live in flesh.** A power belongs to the body carrying it, not to the soul inhabiting it. If Alex wakes up in Yooyeon's body, he operates her power; his own stays behind with his abandoned one. What crosses over with him is not the mechanism but the shape the mechanism pressed him into — psychology, not physics.
+
+**Residence and targeting are separate questions.** Where a power resides is always the flesh. What it reads depends on its design. Kotone's connection tracking resides in Kotone and reads persons — which is why, after the swap, her thread to Yooyeon hangs slack even with Yooyeon's body standing in front of her. The organ works. The person it keys on is not home.
+
+**The archive travels with the organ.** Any accumulated contents come with the body that carries them. Alex inherits not only Yooyeon's receiving but everything she ever received.
 
 ---
 
@@ -81,5 +94,51 @@ The response is faint, but it exists.
 The months Kotone spent observing "Yooyeon" were also months spent forming a connection with Alex without knowing his identity. The thread is faint not because their connection is new or unreal, but because Alex does not believe it belongs to him. He understands Kotone's friendship, attention, and concern as things intended for Yooyeon. He consciously does not want to be found. Still, some quieter part of him recognizes himself when Kotone calls his name.
 
 Kotone follows the broken trail. Whenever it disappears, she calls for Alex again. Each time, something answers.
+
+---
+
+## Yooyeon (S5) — Emotional weight, given only
+
+When someone tells Yooyeon something they have been carrying, the carrying stops being theirs. A confession, a grief, a guilt finally said aloud — the moment it finishes leaving their mouth, the weight of it goes with it. Not symbolically. The feeling itself relocates. They feel lighter because they are lighter: the actual mass of the thing has moved. It settles into her as a small dense point, distinguishable from her own feelings the way a stone in a pocket is distinguishable from the body wearing it.
+
+Delivery completes when the speaker finishes giving. Until that moment, she can step aside — cut the conversation short, turn cold, close the door while they stand there holding something they worked up the courage to bring. There is no subtle version of this. Refusal is not a private conservation of energy; it is a visible act committed against a specific person, and it is remembered. She has done it once.
+
+What she takes stays taken. Nothing digests, nothing returns — there is no mechanism in the design for handing a weight back. But it does not stay the same size. Old weights settle. Slowly, over months and years, the mind makes room the way a house makes room for furniture nobody remembers buying. Strong things do not leave; they become less space-occupying. Her composure — the settledness everyone reads as calm, the steadiness that made her the group's oldest sister — is partly temperament. It is also sediment. She stands on a foundation made of everything people gave her.
+
+This is why she became the anchor. With anyone else, confession accomplishes nothing mechanically — words go out, weight stays where it was. With her, unburdening works, and the relief is immediate and real, and people came back. Nobody assigned her the role. The power built it, one functioning relief at a time, until her door was where the group's private weight went to stop being private.
+
+Nobody has wondered, in all of that, whether the person holding everything would like to set something down. Neither has she. The question has never seemed available to ask.
+
+The weight she refused did not disappear when she refused it. It stayed exactly where it was — in the hands of the person who was bringing it — with the sting of the interruption added on top. She can hold everything except the one thing she would most want to hold, and her refusal guaranteed it weighs more now than it did that night.
+
+### Effect on the story — Alex
+
+The organ transfers with the body. So do its contents.
+
+Alex wakes up owning a vault he did not pack — years of compacted confessions sitting in his chest as unexplained ballast. He does not notice. The first days are too loud inside his head for subtlety, and the camouflage is perfect: his own life arrived pre-weighted, thirty years of things he never told anyone, so an unfamiliar heaviness has nothing to contrast against. Heavy is his baseline. He assumes it is still just him.
+
+He begins to notice when new deliveries arrive — a member crying to him about something small, the feeling landing at an identifiable moment, from outside, wearing someone else's shape. Arrival is teachable. Once he knows what arriving feels like, he can count backward through the mass he woke up with and understand, with growing unease, that some of it was never his.
+
+Under load he reverts to type. Avoidance is his native architecture — monosyllabic days, conversations ended early, doors that stay closed. Under these rules avoidance is refusal. Every conversation he dodges leaves someone standing outside with an undelivered weight, and an undelivered weight compounds: swallowed back down with the sting of having been turned away added to it. From the outside this registers as Yooyeon becoming distant. From the inside it is a drowning man pushing swimmers away without the vocabulary to know that is what he is doing.
+
+---
+
+## Alex — The Unnoticed
+
+> First non-member entry.
+
+Effort spent on other people does not attach to him. When Alex fixes something, covers something, absorbs something so that someone else does not have to carry it — the result lands in the world, but the authorship does not land on him. The repaired thing registers as already fixed. The favor registers as how things turned out. Thanks misfire or arrive oddly, addressed slightly to the side of where he is standing. People benefit from him constantly. Almost none of it accumulates into credit.
+
+The mechanism is bidirectional, which is the part that matters. The same faculty that keeps other people from seeing his effort keeps him from experiencing it as effort. He does not register the maintenance of his own life as labor — the job held for years, the family obligation absorbed without argument, the accommodations made for everyone else's comfort — because noticing is exactly the faculty the power suppresses. Accomplishment arrives as relief. Nothing counts, including to him. Especially to him.
+
+He does not know. That is the center of the design. He has built a complete explanation for his life — chosen distance, sensible withdrawal, protecting people from the burden of himself — and the explanation is even partially true. What it papers over is the possibility that part of why nothing ever changed, no matter what he did, is that his actions were structurally incapable of compounding into recognition. He believes he chose to be unseen. He has no way to check, and the power arranged things so that checking never seemed necessary.
+
+The question the power leaves him with is one he cannot formulate: which parts were him. Thirty years of pattern, and no instrument exists that can separate what the field did from what he decided. He suspects — correctly, and without knowing he suspects it — that if the field were ever removed, the habits would remain anyway. He does not suspect the corollary: that removal would prove nothing about which parts were load-bearing.
+
+### Effect on the story — Alex
+
+Powers live in flesh. When the swap took him, The Unnoticed stayed behind with his abandoned body — which is part of why that body has gone unmissed, unreported, and unfound. Nobody noticed it disappearing, because nobody could notice it in the first place.
+
+What crossed over is only the shape the power pressed him into: the architecture without the engine. In her body, perception works on him. Fans look. Cameras look. Twenty-three people track the moods of the face he wears, and gratitude, admiration, and worry all land on him now with nothing to slide off of. He arrives carrying thirty years of evidence that nothing he does counts, delivered daily into a situation where everything he does counts. The dissonance has no mechanism left to blame. For a man whose fallback story is that he deserves what he gets, that is not relief. It is ammunition.
 
 ---
