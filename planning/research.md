@@ -178,20 +178,24 @@ There is no universally correct system. The right choice is whichever system is 
 ### Members (24)
 Listed in unit groupings for reference. Full profiles in `characters/members/`.
 
-**Acid Angel from Asia (AAA):** Seoyeon, Nakyoung, Yubin, Kaede, Dahyun, Chaeyeon
+**Acid Angel from Asia (AAA):** Hyerin (S2), Yooyeon (S5), Nakyoung (S7), Yubin (S8)
 
-**LOVElution:** Jiwoo, Hyerin, Joobin, Hayeon, SooMin, Yooyeon
+**(KR)ystal Eyes (KRE):** Seoyeon (S1), Jiwoo (S3), Chaeyeon (S4), Soomin (S6)
 
-**+(KR)ystal Eyes:** Xinyu, Mayu, Lynn, Hyeongjun (note: Hyeongjun is male — verify group config)
+**LOVElution:** Seoyeon (S1), Hyerin (S2), Yubin (S8), Kaede (S9), Dahyun (S10), Nien (S13), Sohyun (S14), Xinyu (S15)
 
-**EVOLution:** Nien, Soomin (verify overlap), Yoojung, Sohyun, Isa, Ximena
+**EVOLution:** Jiwoo (S3), Chaeyeon (S4), Yooyeon (S5), Soomin (S6), Nakyoung (S7), Kotone (S11), Yeonji (S12), Mayu (S16)
 
-> Note: tripleS has a complex unit structure where members participate in rotating sub-units. Verify current lineup and unit assignments as of story setting date.
+**Glow (Cream01 DIMENSION):** Chaewon (S21), Sullin (S22), SeoAh (S23), Jiyeon (S24)
+
+**Visionary Vision (Divine01 DIMENSION):** Hyerin (S2), Yooyeon (S5), Nakyoung (S7), Yubin (S8), Kaede (S9), Kotone (S11), Yeonji (S12), Nien (S13), Sohyun (S14), Xinyu (S15), Lynn (S17), Jiyeon (S24)
+
+> Note: members participate in multiple units simultaneously (e.g., Jiyeon is in both Glow and Visionary Vision as of Day 0). Unit rosters as of the story setting date.
 
 ### Group Dynamics Notes
-- tripleS is a "universe" concept group — fans (Cophins) participate in decisions
+- tripleS is a 24-member group under MODHAUS with a rotating sub-unit ("DIMENSION") system — fans (**WAV**, 웨이브) vote on unit formations and other decisions through Gravity on the Cosmo app
 - Members have distinct personalities and public personas
-- The group debuted in 2023 and has a large, dedicated fandom
+- First unit (AAA) debuted October 2022; the full 24-member roster assembled with ASSEMBLE24 (May 2024)
 
 ---
 
