@@ -18,6 +18,7 @@
 
 - **Known traits:** Intelligent, observant, composed. Older-sister energy — a presence that is calm enough to make rooms feel steadier. Rarely the most visible member but consistently present. Not known for emotional display or crying in public; the composure reads as settled rather than cold.
 - **Role in the group:** Informal emotional anchor. The person members bring private things to — not the one who manages schedules or interfaces with management (that is Seoyeon), but the one whose door is open. The group's emotional infrastructure runs partly through her without this being named or performed. She is the oldest member by age; the role fit naturally onto that.
+- **How members address her:** See `planning/naming-conventions.md` for the full reference. Each member uses a specific form based on their personality and closeness. Seoyeon's form (Yooyeon-a) is unique and carries particular weight in scenes.
 - **Public image:** TBD — further development needed for the gap between public persona and private person that Alex will discover in Arc 2.
 - **Alex's prior perception of her:** Casual, secondhand. He knows she's beautiful and from what he watched of Badge War Season 1, came away with the impression that she's also genuinely smart. That impression has stayed loosely. Nothing deeper. The gap between that thin perception and the reality of her life — her relationships, her private world, her inner texture — is load-bearing for Arc 2.
 
@@ -64,13 +65,49 @@ From Arc 2 onward, Yooyeon exists in a state that manifests through Alex's dream
 
 **Her character in the dream space** grows across the story's arc. She pushes back. She has opinions about what Alex is doing and what he is becoming. She is not a passive presence. The relationship that develops between them in the dream space — partial, wordless in early arcs, more genuine as the story progresses — is the only relationship in the story where Alex cannot manage the distance. She is not addressable as a member. She is not performable as Yooyeon. She is simply herself, in whatever the dream state is, and he has to be simply himself in return.
 
+**Her arc across the dream space — from pity to genuine help.**
+
+Her starting point is not warmth. In the early period, when Alex is at his most desperate — no knowledge of idol life, no map for the performance demands, the body-swap still acute — she acts, when she acts at all, from something closer to pity than care. She cannot watch someone drown in her body without throwing something. This does not mean she has decided anything about him. She does not have to like him for the reflex to fire.
+
+What changes her is the narrating. From Arc 3 onward, Alex begins telling her things — significant events in her life, what the members said, how a rehearsal went, what he has learned about her. He does this as a private choice, not knowing with certainty she hears. She does hear. And across that narration, she builds a picture of him: not the body-swap situation, which she was already aware of, but *him* — how he processes, what he notices, what he says when he is not performing anything for anyone. The person who would choose to keep someone informed about their own life, without being asked, without calculating the return.
+
+As she builds that picture, her relationship to helping shifts. It stops being a reflex against watching something fail. It becomes something more specific — directed at him as a person she has come to know. The knowledge transfer that began as pity becomes intentional. She is helping him because she understands him, not because she can't look away from the distress.
+
+By the time the final dream arrives, she knows him well enough to argue for his life. That is the full distance the relationship traveled. The starting point being pity is what gives it that distance to cover.
+
 ### The Key Character Question
 In the moments when Alex almost reaches her in the dream space — when the gap almost closes — does she reach back, or does she hold the distance? This answer defines her character across the story's full arc. It should be determined before writing any dream sequence, and the answer should be consistent across all appearances. The answer is branch-specific — it may differ between the endings variants (see endings/ branches).
 
-### Her Final Choice (Bittersweet Ending)
-Yooyeon discovers the return mechanism and understands what using it would cost Alex. She breaks it herself. The dreams stop. She does not tell him. She has watched him build something in her life — the relationships, the capacity for care he never had before — and she has weighed that against what she would be returning to (the university pressure, the exhaustion, the impossible balance). Her choice is made with full awareness. It is not only sacrifice; it is also, in some sense, a decision for herself.
+### Her Role in the Final Dream (Alex-Sacrifice Branch)
+> *This section documents the endings/alex-sacrifice branch. The Yooyeon-sacrifice version is on main.*
+> *Beat structure established 2026-04-13.*
 
-Alex does not know she chose this. He cannot thank her. He cannot refuse her. He carries her gift without knowing it was given deliberately.
+The barrier is present at the start of the final dream — the gap that has defined their contact across the whole arc. The argument happens across it. She fights for him to stay. She does not want this.
+
+The argument ends when he tells her the thing he has never told anyone: the biographical fact of the overheard argument, the night he understood he was unplanned. He tells it across the barrier — brief, minimal, his voice. The first and only time he has said it to anyone.
+
+She responds with two lines, still across the distance: *"That wasn't your fault."* Then: *"You never told me, Alex."* His name in her mouth — the only time anyone in the story addresses him as himself. Said with grief, not accusation. He narrated everything to her across the arc, and this one thing he kept.
+
+He does not respond. He crosses.
+
+The barrier closes from his side — position-specific: only the occupier can close the gap from the body's side. She cannot do this from the displaced side regardless of understanding. The hug is the act of crossing — the first sincere physical closeness he has ever initiated in the story. She meets him. Not acceptance, but she has run out of ways to fight and meets him rather than pulling away.
+
+Inside the hug: he tries to say something, almost says *"I'm sorry,"* catches it — wrong register, the self-blame layer — and decides not to. He says *"Thank you, Yooyeon."* The scene ends here, with them still holding each other.
+
+**What this asks of her:** She is not passive in the second half of the scene. She named him — *"You never told me, Alex"* — and that naming is what moves him to cross. She receives the crossing. She holds him. That is not agreement; it is what she has when argument fails. She gives him what she has left.
+
+She wakes in her body carrying full knowledge of what he chose and why. She was there for the argument. She cannot unknow it.
+
+**What she carries returning:**
+- The knowledge that he chose this deliberately, from a place of peace — not self-erasure, not punishment, genuine recognition
+- The weight of having argued against it and lost — not cleanly, not with resolution, just: he acted and now she is here
+- Over a year of his life in her body, which she perceived abstractly — the shape of what he built in her relationships, her world
+- The knowledge that people she will return to loved him, and that their grief is real, and that she will have to hold that alongside her own
+
+**The return:**
+Yooyeon does not wake to the life she left. She wakes to a life that has been lived and changed. Her relationships have been shaped by someone who was not her. Some things are different from how she would have kept them. Some things are better than how she left them. She has to figure out what is hers.
+
+She chooses to tell the group what happened. This is fully her decision. See outline.md — The Second Reveal.
 
 ### Questions the Story Holds
 - What is the dream state like for her — peace, limbo, or something else entirely?

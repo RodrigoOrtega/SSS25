@@ -58,8 +58,27 @@
 - **Status:** Resolved — see Resolved section
 
 ### The Hauses — Bedroom and Rooming Arrangements
-- **Status:** Unresolved
-- **Open:** How many bedrooms per haus? Do members share bedrooms? If so, who rooms with whom in Spring haus specifically (Jiwoo, Alex/Yooyeon, Nakyoung, Kotone, Xinyu, Mayu)? This directly affects Alex's available private space in Arcs 1–2.
+- **Status:** Partially resolved
+- **What's established:** 4 bedrooms per haus, 3 communal bathrooms. Spring haus resolved: Yooyeon private room (seniority; load-bearing for Arc 2 investigation and processing); Kotone + Mayu shared (J-line; narrative payoff — first two people who know the secret share a door); Jiwoo + Nakyoung shared (low-noise pairing); Xinyu private room (first to shift post-reveal; processes her doubts without a daily roommate reinforcing the enemy position). See hauses.md.
+- **Open:** Bedroom arrangements for Summer, Autumn, and Winter hauses.
+
+### Arc 1 — Day 0 Sequence
+
+- **Status:** Partially resolved — see Resolved section for session 2026-04-20 decisions
+
+**Open:**
+- Which Spring haus members are present on the morning of Day 0, and which are out? (Affects how many interactions Alex navigates before the day ends and how exposed he is from the start.)
+- What specific object(s) in Yooyeon's room are the first to make her real to him — not just "wrong room" but *her* room? (Load-bearing for the Yooyeon trail; the first item that collapses the distance between the public image and the actual person.)
+- The Kotone walk-in: what specifically does she want when she arrives, what is the exchange, and how does it end? (Scene-level detail; the scene purpose is established — she catches him at the mirror — but the specific texture is TBD.)
+
+> For full scene-level notes and writing instructions, see `planning/arc-01-morning-sequence.md`
+
+---
+
+### Cosmo Lives — Performance Under Dual Observation
+- **Status:** Unresolved — practical pressure note for Arc 3 onward
+- **What's established:** tripleS members broadcast personal Cosmo lives from their own rooms, not from a shared studio. These are intimate, informal streams. Management monitors all streams in real time: for inappropriate fan chat, for anything the member says that creates a PR issue, and for the member's general presentation. Alex must conduct these as Yooyeon, live, from her room, under simultaneous observation from fans with calibrated expectations of her and management who will notice deviation from her established pattern. No retakes. No editing. The most exposed version of the performance.
+- **Open:** How does Alex handle his first Cosmo live? Does management notice anything in his early streams — a different cadence, a different way of responding to fans? Does a Cosmo live slip become part of the identity leak accumulation? Does the format (intimate, fan-facing, unedited) produce a specific kind of near-miss that other obligations don't?
 
 ### The Hauses — Post-Reveal Faction Assignment
 - **Status:** Resolved — see Resolved section
@@ -76,6 +95,11 @@
 - **Status:** Partially established
 - **What's established:** A male fan attempts to touch Alex inappropriately. Private setting — no public witnesses, not at a fansign. Happens after the reveal. Alex absorbs it alone initially; this is consistent with his pattern of carrying things solo and not asking for help. He eventually tells Mayu — the first time in the story he voluntarily asks for something from someone. He asks her to keep it quiet. Mayu holds the information, then decides Seoyeon needs to hear it, and carries it to Seoyeon directly without Alex's involvement. This is the first involuntary crack in Seoyeon's enemy position. Hayeon finds out separately — either through Mayu or through Alex in a later, quieter moment — completing the echo of the pinky promise scene (first time he couldn't receive her grace; this becomes an instance of him finally turning toward someone).
 - **Open:** Exact timing within Arc 5 relative to other events. Who else in the ally/middle network hears about it and in what order. Whether Seoyeon's reaction when she hears is visible to Alex or happens entirely off-screen. Whether Hayeon finds out through Mayu or through Alex directly.
+
+### Arc 3 — The Idol Work First Crack
+- **Status:** Unresolved
+- **What's established:** Alex spends the Visionary Vision promotional period performing love for the work that he observes in others but cannot access in himself. This is a structural problem, not a competence problem — it does not lift when the choreography improves, because the block is the same one that prevents him from caring about anything. At some point after or near the end of Visionary Vision, or possibly during the next subunit, something gets through before the architecture can stop it. Not investment, not love for the work — the briefest presence, brief enough he can almost dismiss it. The first time the performance stops being purely endurance and becomes something adjacent to being in it.
+- **Open:** What is the specific texture of that moment? What triggers it — a rehearsal moment, a fan interaction that goes differently than he expected, the body doing something through muscle memory before the mind can redirect it? Does he recognize it as significant when it happens, or only in retrospect?
 
 ### Arc 5 — The Pressure Architecture (Multiple Breaking Points)
 - **Status:** Established as a structural principle
@@ -153,7 +177,8 @@
 
 ### Nakyoung
 - Does the Nakyoung-Yooyeon friendship survive the reveal? The security she felt was real, but built around someone who wasn't there.
-- Which faction does she land in?
+- Which faction does she land in? **Resolved: enemy faction.** Her INFP values around authentic connection make the reveal a specific violation — she doesn't lose Yooyeon in the abstract, she loses the specific relationship she thought she had.
+- **Arc 5 trajectory — unresolved:** She is the first member whose warmth finds the part of Alex he is hiding from himself (pre-reveal). Her enemy position means the first genuine connection he allowed himself is structurally unavailable after the reveal. Does she move out of the enemy position in Arc 5? If so, what triggers the shift — and does she reach a partial restoration (half or three-quarters of pre-reveal) before Alex is gone? The partial restoration would address, incompletely, the sibling wound his actual siblings created. It does not have to close fully. Whether she arrives before or after he activates the mechanism is load-bearing for the ending's emotional weight.
 
 ### Hyerin
 - What gives the Soomin connection its depth if it isn't romantic?
@@ -165,6 +190,33 @@
 
 ### Alex — Receiving Care From Mayu (Post-Assault)
 - Mayu's care, post-reveal, is directed at Alex specifically — not at Yooyeon, not at the body. She is the first person who knows who he actually is and offers him something without asking for anything back. Does Alex let it land, even partially? Or does the self-blame layer fire immediately and categorize it as unearned? This scene is the first real test of whether the architecture can be breached from the outside.
+
+---
+
+---
+
+## Endings/Alex-Sacrifice Branch — Specific Questions
+
+> Questions specific to this branch. Shared questions (dream thread, goodbye window, second reveal) are in the sections above.
+
+### The Final Dream — Dialogue
+- **Status:** Resolved — see Resolved section (2026-04-13)
+
+### Does Yooyeon reach back in near-contact moments (pre-final-dream)?
+- **Status:** Resolved — see Resolved section (2026-04-13)
+
+### How does Alex discover the mechanism?
+- **Status:** Partially resolved
+- **What's established:** The mechanism is internal, not external — no object, ritual, or found document. The discovery is the realization of capacity: Alex understands, in late Arc 5, that the barrier he has maintained across thirty years is the mechanism's carrier, and that he has become someone who can break it from peace rather than despair or resignation. He could not have done this earlier — not because the option was unavailable, but because he was not yet the person capable of choosing it from the right place.
+- **Open:** What is the specific moment or trigger in late Arc 5 that produces this realization? Does it come through the dream space — something in how the near-contact feels, a pattern he finally names? Does something in waking life precipitate it? The exact scene or sequence of recognition remains TBD.
+
+### What does Yooyeon's return look like to the outside world?
+- **Status:** Unresolved
+- **Open:** Is there a visible moment of transition — she simply wakes up? Does it happen when he is alone, or in the presence of others? The first person to interact with her after the return will need to navigate something they can't explain. Does anyone notice immediately that something has shifted?
+
+### Yooyeon's relationship with the ally members post-return
+- **Status:** Unresolved
+- **Open:** Mayu, Kotone, and the ally haus loved Alex and helped him become who he became. They will grieve him. Yooyeon returns to people who have an intimate relationship with her body and her life but through someone else. What is the specific texture of her first interactions with Mayu — the person who held Alex most directly? Does she know from her abstract perception that Mayu was the anchor? What can she give Mayu, if anything?
 
 ---
 
@@ -195,3 +247,12 @@
 | The unspoken goodbye window — structural placement | After Alex discovers the return mechanism and decides (late Arc 5), a window opens before activation. He moves toward certain members quietly — something not done with them before. Not dramatic gestures. At least one attempt fails. He withholds from Yooyeon in the dream space during this window. Window closes at activation. Seoyeon and Sohyun specifically identified as resistant members he attempts to reach. | 2026-04-10 |
 | Seoyeon's arc — what it can and cannot resolve | Her arc with Alex ends incomplete — she never arrives at the place where it could have mattered to him while he was still there. What the story gives her instead is the beginning of the arc that actually belongs to her: the unresolved thing with Yooyeon. That resolution requires the real Yooyeon — it cannot be provided by Alex. | 2026-04-10 |
 | Core thematic statement — what Alex's story is about | A man who lost the ability to desire. The swap shows him a side of life full of care, wanting, giving and receiving. At the very end, he makes peace with his past and current life — grateful for the experience, but recognizing it is not his place to take. The ending must come from peace, not from the self-blame layer. The bad-for-Alex ending is the version where this peace is never reached. | 2026-04-10 |
+| The Final Dream — Dialogue (alex-sacrifice branch) | Beat structure established. Sequence: argument across the barrier → Alex tells the secret (the overheard argument, being unplanned) across the barrier → Yooyeon: *"That wasn't your fault"* / *"You never told me, Alex"* (his name, across the gap, with grief not accusation) → Alex silent → he crosses (hug — first sincere physical closeness he initiates in the story) → she meets him → inside the hug: he almost says *"I'm sorry,"* catches it (self-blame layer, wrong register — he is returning something, not apologizing), decides not to → *"Thank you, Yooyeon"* → scene ends in the hug. The name exchange is the last thing between them: she gives him his, he returns hers. Full documentation in outline.md. | 2026-04-13 |
+| Does Yooyeon reach back in near-contact moments — alex-sacrifice branch | Yes. She has been reaching back throughout. This is consistent with the final dream: she argues for him to stay, meaning she has always wanted him to remain. The relationship in the dream space is mutual from early in the contact, not unidirectional. This gives the final argument its full weight — she is not a passive presence who suddenly objects at the end; she has been reaching, and the final dream is the last form of that reaching. | 2026-04-13 |
+| Arc 1 scope and pacing constraint | Day 0 (June 24) through ~Visionary Vision gravity announcement (~June 30). Does NOT contain idol stage performance, choreography confrontation, or Visionary Vision pressure. Glow is the active unit, providing Alex's buffer. Arc 1 ends with him having survived the first morning; unresolved questions (Yooyeon's whereabouts, why, what to do) are Arc 2 questions. | 2026-04-20 |
+| Does Alex cry in Arc 1? | No. The architecture holds longer than expected — which is its own texture. Saved for Arc 2, where the first cry is triggered by something specific to Yooyeon discovered on the trail (a belonging, a message, something small that makes her real). Landing there makes it part of the Yooyeon trail rather than a general shock response. | 2026-04-20 |
+| When does Alex first hear his own voice? | Private minimal test — one syllable, cleared throat, a word read from the room — before Mayu's knock. Clinical, brief, just checking the variable. The test tells him what the voice sounds like alone. It does not prepare him for using it. The knock reveals the inadequacy. | 2026-04-20 |
+| First external demand on Day 0 | Mayu knocks through the closed door to ask about breakfast. Established line: *"Yooyeon unnie, are you awake? I'm making breakfast, I want to make some eggs, are you ok with that?"* The exchange is through the door — she has not seen him. He produces correct content in the wrong register (flat, no warmth). First identity leak entry: Day 0, texture only, nothing she can act on. | 2026-04-20 |
+| Does Alex go to breakfast? | Yes. Not because he's ready — because not going costs more. Staying behind the door requires a second performance (an excuse) with Mayu's care reflex already activated. Going requires appearing and eating eggs. The cost calculation is not close. His INTP information-gathering pull also operates: the kitchen gives him data (who is in the haus, what a morning here looks like). | 2026-04-20 |
+| Phone access on Day 0 | Accessed at breakfast when asked about schedule — natural trigger, not a dramatic beat. Touch ID unlocks on his thumb (her biometric data is now his — first time the body does something useful for him). Calendar mostly clear; one note at end of week about Visionary Vision Gravity announcement. He does not know what a Gravity is precisely; does not ask (risk of exposure); files for private research. Answer at table: "Nothing today." | 2026-04-20 |
+| Naming conventions — how members address Yooyeon | Documented in full. See `planning/naming-conventions.md`. Key forms: Yooyeon unnie (standard), Yooyeonni (casual contraction), Unnie alone (Nakyoung and close members), Yooyeon-i (affectionate), Yuyu (Hayeon only), Yuni (Nien or Lynn TBD), Yooyeon-a (Seoyeon exclusively — same-age marker, co-leader closeness). | 2026-04-20 |

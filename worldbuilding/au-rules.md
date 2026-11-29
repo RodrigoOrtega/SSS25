@@ -39,8 +39,23 @@ These sequences are not frequent or dramatic. They are recurring, brief, and emo
 - What the dream state is like for her experientially — whether it is peace, limbo, or something else
 - The exact texture of how her abstract perception works
 
-### The Ending Function
-A return mechanism exists — a way for Yooyeon to come back to her body. The process would cost Alex his existence. Before that mechanism can be used, Yooyeon breaks it herself. The dreams stop. Alex wakes up one day and she is simply gone from that space. He does not know she chose this. The story does not explain how she broke it. The mechanism of the swap was never explained; the mechanism of its ending is not explained either.
+### The Ending Function (Alex-Sacrifice Branch)
+> *This branch documents the endings/alex-sacrifice version. The Yooyeon-sacrifice version (Yooyeon breaks the mechanism herself) remains on main.*
+> *Mechanism established 2026-04-13.*
+
+The return mechanism is not external. There is no object, no ritual, no spell. The mechanism is the breaking of the self-imposed barrier — the love and care block Alex imposed on himself across thirty years and maintained across the whole story. The barrier was always the mechanism's carrier.
+
+The mechanism is position-specific: only the occupier can close the gap from the body's side. Yooyeon cannot activate the return from the displaced side regardless of understanding or intent. The closing must come from him.
+
+Two things are required for the closing:
+
+**The secret.** Alex tells Yooyeon the thing he has never told anyone — the biographical fact of the overheard argument, the night he understood he was unplanned. Telling it is what makes crossing possible. Without it, the barrier holds.
+
+**The crossing.** He walks through the barrier to reach her. The hug is the act of crossing — the first sincere physical closeness he has ever initiated. This closes the split. The dreams stop. She wakes in her body.
+
+Alex discovers the mechanism in late Arc 5 — not as external information found, but as the realization of capacity: he understands that the barrier is the mechanism's carrier, and that he has become someone who can break it from peace rather than despair. He withholds this from Yooyeon in the dream space during the goodbye window, to prevent her from acting to block him before he can use it.
+
+The mechanism of the swap was never explained. The mechanism of its ending is not explained either. The story does not need to explain how it works — only that he knew what it would cost and chose it anyway.
 
 ---
 
