@@ -14,7 +14,7 @@
 - This README — the outline text as it stood on `main`, reproduced verbatim below
 - `final-dream.md` — first-draft prose of the final dream for this version (previously `drafts/arc-06-bittersweet/final-dream.md`)
 
-**Known dependencies if this becomes current again:** `planning/subplots.md` dream thread ("the gap closes from her side") already matches this version. `characters/yooyeon.md` "Key Character Question" (does she reach back?) was resolved *yes* for the Alex version; this version would need its own answer. Memory/open-questions entries for this version are listed at the bottom.
+**Known dependencies if this becomes current again:** `planning/subplots.md` dream thread, Arc 6 bullet, would need its previous wording restored: *"Arc 6: The final dream is categorically different. The gap closes from her side. Something is communicated that has not been communicated before. Then the dreams stop."* (replaced 2026-11-28 with the Alex-sacrifice wording). `characters/yooyeon.md` "Key Character Question" (does she reach back?) was resolved *yes* for the Alex version; this version would need its own answer. Memory/open-questions entries for this version are listed at the bottom.
 
 ---
 
