@@ -94,8 +94,9 @@ The reader, knowing Yooyeon's backstory — the university pressure, the exhaust
 - Arc 3–4: Contact becomes more consistent. He learns to wait rather than reach. He begins speaking to her without expecting response — telling her things. A relationship forms in adverse conditions, partial and wordless, but real.
 - Arc 5: The contact deepens as the story's pressures peak. She is more present, more specific. The near-contact quality intensifies. He has told her enough by now that she has a picture — not complete, but real — of who he is and what he has built.
 - Arc 6: The final dream is categorically different. The gap closes from her side. Something is communicated that has not been communicated before. Then the dreams stop.
+  - ⚠ *Flagged 2026-11-28: "the gap closes from her side" matches the Yooyeon-sacrifice variant. In the current (Alex-sacrifice) version the barrier closes from **his** side — the occupier's side, the only side it can be closed from (outline.md, Arc 6). Needs a decision on how to reword this line; left as written until then.*
 
-**Key open question:** In the moments when Alex almost reaches her — when the gap almost closes — does she reach back, or does she hold the distance? This answer defines her character across the story's full arc. The answer should be consistent with the ending branch being written (see endings/ branches for branch-specific resolution of this question).
+**Key open question:** In the moments when Alex almost reaches her — when the gap almost closes — does she reach back, or does she hold the distance? This answer defines her character across the story's full arc. The answer should be consistent with the ending branch being written (current version: resolved *yes* — see open-questions.md; the alternative ending lives in `variants/endings/`).
 
 **Structural function:** Primary vehicle for Yooyeon's presence in the story; investigation subplot; direct feed into the ending regardless of branch.
 

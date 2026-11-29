@@ -39,8 +39,8 @@ These sequences are not frequent or dramatic. They are recurring, brief, and emo
 - What the dream state is like for her experientially — whether it is peace, limbo, or something else
 - The exact texture of how her abstract perception works
 
-### The Ending Function (Alex-Sacrifice Branch)
-> *This branch documents the endings/alex-sacrifice version. The Yooyeon-sacrifice version (Yooyeon breaks the mechanism herself) remains on main.*
+### The Ending Function (Alex-Sacrifice — Current Version)
+> *This section documents the current ending version. The Yooyeon-sacrifice version (Yooyeon breaks the mechanism herself) is kept at `variants/endings/yooyeon-sacrifice/`.*
 > *Mechanism established 2026-04-13.*
 
 The return mechanism is not external. There is no object, no ritual, no spell. The mechanism is the breaking of the self-imposed barrier — the love and care block Alex imposed on himself across thirty years and maintained across the whole story. The barrier was always the mechanism's carrier.

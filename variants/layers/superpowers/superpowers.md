@@ -1,7 +1,8 @@
 # Superpowers — Non-Canon
 ## A hypothetical: what power would each member have?
 
-> This file is non-canon. None of this is intended for the main story.
+> **Layer status: exploring** (2026-11-28). Not yet part of the current version — the user wants to try it, and may promote or drop it. See `README.md` in this folder.
+> *Originally written as a non-canon hypothetical ("None of this is intended for the main story"); that framing changed when the user decided they want to pursue it.*
 > Developed collaboratively, one character at a time.
 > Alex has an entry at the bottom — see Framework Rules for what the swap does to powers.
 

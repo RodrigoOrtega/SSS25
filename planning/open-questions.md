@@ -1,6 +1,8 @@
 # Open Questions & Unresolved Flows
 
-> This file tracks story decisions, character questions, and plot flows that have been raised but not yet resolved. Update entries as decisions are made — mark resolved questions with the decision reached and move them to the Resolved section at the bottom. Do not delete resolved entries; they are a record of how the story was built.
+> This file tracks story decisions, character questions, and plot flows that have been raised but not yet resolved.
+>
+> **Three states:** *Open* (undecided) → *Leaning* (the current version builds on it, but the user hasn't committed — expect it may change) → *Resolved* (decided). Leaning decisions are listed in their own section below; when one changes, the old version moves to `variants/` (see `variants/README.md`). Update entries as decisions are made — mark resolved questions with the decision reached and move them to the Resolved section at the bottom. Do not delete resolved entries; they are a record of how the story was built.
 
 ---
 
@@ -121,9 +123,7 @@
 - **Open:** What can Yooyeon perceive from the dream state? Can she observe events in her waking life? Is her knowledge of Alex's situation limited to the dream contacts, or does she have broader perception? This affects how complete her choice can be.
 
 ### The Bittersweet Ending — The Moment of Yooyeon's Choice
-- **Status:** Partially resolved
-- **What's established:** Yooyeon breaks the return mechanism in the final dream. The final dream is structurally distinct from all others — the gap closes from her side for the first time. She speaks two lines: *"I have somewhere, some place to go"* and *"And you do too."* Alex reaches, tries to offer himself in her place, she closes that door. He wakes to her absence. The dreams do not return. He does not know her choice was deliberate.
-- **Open:** When in Arc 5 does the final dream occur relative to other events — after the assault scene, after Seoyeon's first crack, or at a different point? Does he try to reach her in dreams again after this and find nothing, or does he understand without being told that this was the last one?
+- **Status:** Moved to `variants/endings/yooyeon-sacrifice/README.md` (2026-11-28) — specific to the Yooyeon-sacrifice version, which is an alternative, not current.
 
 ### The Dream Thread — Evolution and Pacing
 - **Status:** Framework established (session 2026-04-10); pacing unresolved
@@ -195,9 +195,9 @@
 
 ---
 
-## Endings/Alex-Sacrifice Branch — Specific Questions
+## Current Ending (Alex's Sacrifice) — Specific Questions
 
-> Questions specific to this branch. Shared questions (dream thread, goodbye window, second reveal) are in the sections above.
+> Questions specific to the current ending version. Questions for the alternative (Yooyeon's sacrifice) live in `variants/endings/yooyeon-sacrifice/`. Shared questions (dream thread, goodbye window, second reveal) are in the sections above.
 
 ### The Final Dream — Dialogue
 - **Status:** Resolved — see Resolved section (2026-04-13)
@@ -217,6 +217,17 @@
 ### Yooyeon's relationship with the ally members post-return
 - **Status:** Unresolved
 - **Open:** Mayu, Kotone, and the ally haus loved Alex and helped him become who he became. They will grieve him. Yooyeon returns to people who have an intimate relationship with her body and her life but through someone else. What is the specific texture of her first interactions with Mayu — the person who held Alex most directly? Does she know from her abstract perception that Mayu was the anchor? What can she give Mayu, if anything?
+
+---
+
+## Leaning — Current, Not Committed
+
+> Decisions the current version is built on, which the user may still change. When one changes, the replaced version goes to `variants/` rather than being deleted.
+
+| Decision | Current choice | Alternatives kept | Since |
+|----------|----------------|-------------------|-------|
+| Which bittersweet ending is current | **Alex's sacrifice** — Alex breaks his own barrier from the body's side in the final dream; Yooyeon wakes knowing what he chose (outline.md, Arc 6) | Yooyeon's sacrifice — `variants/endings/yooyeon-sacrifice/` | 2026-04-10 (current since); recorded as Leaning 2026-11-28 |
+| Superpowers | **Exploring** — not yet part of the current version; the user wants to try it | Lives entirely in `variants/layers/superpowers/` until promoted | 2026-08-22; recorded 2026-11-28 |
 
 ---
 

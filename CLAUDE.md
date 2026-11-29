@@ -4,7 +4,7 @@
 
 A personal, long-form fanfiction set in an alternate universe based on the 24 tripleS K-pop group members. The protagonist is Alex, a 30-year-old man who wakes up one morning inhabiting the body of Yooyeon, one of tripleS's members. The story is semi-realistic, slow-burn, and meant for personal artistic expression — not for publication.
 
-**Core premise:** Body swap (Alex ↔ Yooyeon), unexplained, permanent ambiguity. Alex must navigate Yooyeon's life, relationships, and identity while experiencing constant internal turmoil.
+**Core premise (the only fixed point):** Body swap (Alex ↔ Yooyeon), unexplained, permanent ambiguity. Alex must navigate Yooyeon's life, relationships, and identity while experiencing constant internal turmoil.
 
 **Tone:** Introspective, grounded, emotionally heavy. Slow pacing is intentional.
 
@@ -28,7 +28,7 @@ A personal, long-form fanfiction set in an alternate universe based on the 24 tr
 - **Bad for Yooyeon** — Yooyeon's return or existence is undermined by Alex's presence
 - **Non-conclusive** — The story ends open; no resolution, the ambiguity is the point
 
-**Current state:** The bittersweet ending is the chosen destination, and it exists in two versions on two git branches — **Yooyeon's sacrifice** (on `main`) and **Alex's sacrifice** (on `endings/alex-sacrifice`, the actively developed one). The other three endings remain documented alternatives. `planning/outline.md` on the checked-out branch is the source of truth for the details; check which branch you are on before reasoning about the ending.
+**Current state:** The bittersweet ending is the current destination. Its current version is **Alex's sacrifice** (`planning/outline.md`, Arc 6). The earlier **Yooyeon's sacrifice** version is kept in full at `variants/endings/yooyeon-sacrifice/`. The other three endings remain documented alternatives in the outline. Which version is current is a *Leaning* decision, not a final one (see `planning/open-questions.md`).
 
 ---
 
@@ -38,7 +38,8 @@ A personal, long-form fanfiction set in an alternate universe based on the 24 tr
 SSS25/
 ├── CLAUDE.md                      # This file
 ├── .claude/commands/resume.md     # /resume — restores session context
-├── .github/                       # Copilot instructions + resume prompt (parallel copy of these rules)
+├── .opencode/commands/resume.md   # OpenCode's equivalent of /resume
+├── .github/                       # Copilot instructions + resume prompt (older parallel copy of these rules)
 ├── planning/
 │   ├── outline.md                 # Full arc-by-arc outline, including ending branches
 │   ├── themes.md                  # Themes, motifs, tone notes
@@ -63,33 +64,41 @@ SSS25/
 │       ├── bittersweet/
 │       ├── bad-yooyeon/
 │       └── non-conclusive/
-└── drafts/                        # Raw drafts, discarded scenes, experiments
-    ├── arc-06-bittersweet/        # e.g. final-dream.md
-    └── non-canon/                 # Experiments outside canon (e.g. superpowers.md)
+├── drafts/                        # Raw drafts and discarded scenes for the current version
+└── variants/                      # Everything that is NOT the current version (see below)
+    ├── README.md                  # Index of every variant and its status
+    ├── endings/                   # Alternative endings (e.g. yooyeon-sacrifice/)
+    ├── approaches/                # Alternate starts / other ways of doing things
+    └── layers/                    # Cross-cutting ideas that can be added or removed (e.g. superpowers/)
 ```
-
-Some of these files only exist on certain branches until they are merged; if a file listed here is missing, check `git branch` before assuming it was never written.
 
 ---
 
-## Branch Strategy
+## Versions and Variants — How the Story Is Organized
 
-**Rule: Never commit directly to `main`.** All work happens on a branch. Merging to `main` requires explicit user approval.
+The story isn't settled, and the user changes their mind often and wants old versions to stay available. So the project is organized in three layers, **in folders, not git branches**:
 
-- `main` — Clean, reviewed content. Only merge when the user approves.
-- `arc/XX-name` — One branch per story arc during active drafting
-- `planning/topic` — For planning documents and worldbuilding work
-- `endings/name` — Separate branch per ending variant when writing Arc 6
-- `research/topic` — For research sessions and tip collection
-- `fix/topic` — For corrections to existing documents
+1. **Fixed** — the premise: Alex wakes up as Yooyeon. Nothing else is fixed.
+2. **Current version** — `planning/`, `characters/`, `worldbuilding/`, `drafts/`, `story/`. The version we build on now. Current does not mean decided: personalities, backstory, arc shape and endings can all change.
+3. **Variants** — `variants/`. Every substantial version or idea that is not current, kept in full. **Never treat a variant as current, or pull material from it into the current version, unless the user says so** — even if it would resolve an open question.
 
-**Keep work on the branch it belongs to.** Planning, research, or worldbuilding that isn't specific to one ending should not be committed to an `endings/` branch just because that branch is checked out — create the matching `planning/`, `research/`, or `fix/` branch (from `main`) instead, or ask the user where it should go.
+Two kinds of variant:
+- **Alternatives** replace a section whole (a different ending, a different Arc 1). Each has a README header: kind, status, what it would replace, what it shares with the current version, when and why it was set aside.
+- **Layers** thread through many files (e.g. superpowers). The layer's README lists every touch point, and each passage it adds to a current file is wrapped in `⟨layer: name⟩ … ⟨/layer⟩`, so the layer can be removed or restored cleanly.
 
-**Workflow:**
-1. Create a branch before starting any work
-2. Commit changes to that branch
-3. Inform the user the branch is ready for review
-4. Merge to `main` only when the user says so
+Statuses: *exploring* · *alternative* · *parked* · *dropped*.
+
+### Claude keeps the books
+
+The user relies on Claude to know how the project stands. So:
+- **Before changing a substantial decision**, tell the user which files and sections it touches. Then move the version being replaced into `variants/` (with its header) instead of overwriting it. Small edits don't need this — git history covers them. If unsure whether something is substantial, ask.
+- When adopting, dropping or swapping a variant, update `variants/README.md` and the *Leaning* section of `planning/open-questions.md`.
+- When writing a layer's material into a current file, add the markers and the touch-point row in the same change.
+- When current-version files still describe a variant (or contradict the current version), flag it rather than silently rewriting it.
+
+### Git
+
+Git is history and backup, not a way to hold alternatives. Work happens on `main`. A short-lived branch is fine for a risky restructure, but nothing long-lived: an alternative version belongs in `variants/`, not on a branch. Commit planning/character updates separately from story content. Push only when the user asks.
 
 ---
 

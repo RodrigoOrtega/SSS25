@@ -194,9 +194,9 @@ All four endings share the same entry point but diverge based on what Alex choos
 Alex's sense of self erodes entirely. He stops correcting people who call him Yooyeon. He stops trying. The ending is quiet and devastating — he is still there, but he is not Alex anymore.
 
 ### Bittersweet — The Becoming (Alex's Sacrifice)
-**Active branch. Established 2026-04-10. See also: endings/alex-sacrifice.**
+**Current version (Leaning — see open-questions.md). Established 2026-04-10.**
 
-> *Note: This branch replaces the "Yooyeon's Sacrifice" version documented on main (2026-04-06). The Yooyeon-sacrifice version remains on the main branch as an alternative. This branch develops the Alex-sacrifice version.*
+> *Note: This version replaced the "Yooyeon's Sacrifice" version (2026-04-06) as the current one. The Yooyeon-sacrifice version is kept in full as an alternative at `variants/endings/yooyeon-sacrifice/`, including its final-dream draft.*
 
 The return mechanism exists — a way for Yooyeon to come back to her body. The process would cost Alex his existence. Alex discovers the mechanism in late Arc 5. He makes his decision privately. He does not tell Yooyeon in the dream space — withholding specifically to prevent her from destroying the mechanism before he can use it.
 
