@@ -76,10 +76,10 @@ As she builds that picture, her relationship to helping shifts. It stops being a
 By the time the final dream arrives, she knows him well enough to argue for his life. That is the full distance the relationship traveled. The starting point being pity is what gives it that distance to cover.
 
 ### The Key Character Question
-In the moments when Alex almost reaches her in the dream space — when the gap almost closes — does she reach back, or does she hold the distance? This answer defines her character across the story's full arc. It should be determined before writing any dream sequence, and the answer should be consistent across all appearances. The answer is branch-specific — it may differ between the endings variants (see endings/ branches).
+In the moments when Alex almost reaches her in the dream space — when the gap almost closes — does she reach back, or does she hold the distance? This answer defines her character across the story's full arc. It should be determined before writing any dream sequence, and the answer should be consistent across all appearances. The answer is version-specific — it may differ between ending versions (current: resolved *yes* for the Alex-sacrifice version, see open-questions.md; the alternative lives in `variants/endings/`).
 
-### Her Role in the Final Dream (Alex-Sacrifice Branch)
-> *This section documents the endings/alex-sacrifice branch. The Yooyeon-sacrifice version is on main.*
+### Her Role in the Final Dream (Alex-Sacrifice — Current Version)
+> *This section documents the current ending version. The Yooyeon-sacrifice version is kept at `variants/endings/yooyeon-sacrifice/`.*
 > *Beat structure established 2026-04-13.*
 
 The barrier is present at the start of the final dream — the gap that has defined their contact across the whole arc. The argument happens across it. She fights for him to stay. She does not want this.
