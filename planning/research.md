@@ -215,3 +215,4 @@ Listed in unit groupings for reference. Full profiles in `characters/members/`.
 ## References
 
 > Add useful articles, interviews, or sources here as you find them.
+- **SSSidekick** (https://sssidekick.pages.dev/#members) — fan-made personality quiz with a title, summary, nuance note and ten 0–100 trait scores for each of the 24 members. Full English text saved verbatim in `planning/reference/sssidekick-profiles.md` (pulled 2026-11-30). This is an outside fan reading, not canon: to be compared with `characters/members/` one member at a time, and nothing adopted yet.
