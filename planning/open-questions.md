@@ -186,7 +186,6 @@
 ### Hyerin
 - What gives the Soomin connection its depth if it isn't romantic?
 - Has anyone seen her unperformed layer — the smaller, quieter reaction underneath the Whiteface?
-- When Alex falls behind on choreography in Visionary Vision, who helps him catch up — Hyerin as unit lead, Nakyoung, Kotone, or someone else? And does Alex choose his helper?
 
 ### Alex — The Three-Layer Architecture
 - The surface rationalization ("protecting others from disappointment"), the self-blame fallback ("I'm bad and deserve this"), and the severed biographical fact (the overheard argument, being unplanned) form a three-layer defense structure that has held for thirty years. At what point in the story does this fully collapse — all three layers failing at once? Is this within Arc 5, or does it happen differently across the ending branches? The non-conclusive ending may be the one where it never fully collapses. The bad-for-Alex ending may be the one where it collapses inward.
@@ -274,3 +273,4 @@
 | Seoyeon's silence about the confession — her nature or against it? | Against her nature. She is a fixer by instinct; she hasn't fixed this because she doesn't know how. Yooyeon had part in it by avoiding "the talk" (deflections, excuses). Alex unknowingly continues the same deflection after the swap. | 2026-12-06 |
 | Is Seoyeon competitive? | Yes, very — visible, everyday trait with a cold, calculating streak. Yooyeon is competitive too but with less drive and energy. Show Seoyeon's competitive side in a harmless Arc 3 scene before Arc 4 turns it on Alex. | 2026-12-06 |
 | Hyerin's Whiteface — what's underneath? | Chaos genuinely gets to her (not anger, but it registers). The Whiteface turns that real reaction into a bit, made funny for members and especially for fans and spectators. ESTP in the moment, real need for structure underneath. | 2026-12-06 |
+| Who helps Alex catch up on Visionary Vision choreography? | Hyerin (unit lead) flags the gap once in the corridor and doesn't press — she does not teach. Nakyoung helps, chosen by Alex because she won't ask why. Alex politely avoids Kotone's help because she watches too closely; Kotone notices the avoidance (early evidence, not the discovery trigger). Open: whether Alex asks Nakyoung or she offers. | 2026-12-06 |

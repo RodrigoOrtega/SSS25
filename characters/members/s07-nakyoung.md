@@ -32,6 +32,12 @@
 
 Nakyoung being a friend of Yooyeon's matters for Arc 3: she will have a real reference point for how "Yooyeon" normally behaves in low-stakes, casual settings. The teasing dynamic in the group also means Alex may have to respond to jokes at "his" expense without knowing the established rhythm — how Yooyeon usually reacts, what the correct level of mock-annoyance is, whether she plays along or stays dry.
 
+**She is the one who helps him with the choreography (decided 2026-12-06).** When Alex falls behind in Visionary Vision, Nakyoung is who he practices with. This is Alex's calculation as much as her kindness: of everyone who could help, she is the one who will not ask why Yooyeon has forgotten the choreography. The quality that made her Yooyeon's place to rest — she doesn't investigate what you're carrying — makes her the safest possible teacher for a stranger hiding in that body. She goes over the moves with him, patiently, without questions. To her it is just helping a friend who is tired or off. (Whether Alex asks her or she offers is open.)
+
+**What this costs her at the reveal.** Her enemy position is rooted in learning the security she felt was built around someone who wasn't there. The practice sessions make that specific: she spent hours teaching a stranger to move like her friend, and never asked, because not asking was how she loved Yooyeon. Her own discretion was what let him hide. That is part of what she has to look back on.
+
+> Tier note: Nakyoung is a scene-presence character in `planning/subplots.md`. Recurring practice sessions fit that tier as texture; giving them a full arc would mean a tier change, which needs a decision.
+
 ---
 
 ## Relationship with Alex (as Yooyeon)

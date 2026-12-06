@@ -39,6 +39,8 @@ Hyerin's Whiteface dynamic requires an Auguste to be complete. She makes the fac
 
 The Visionary Vision structure compounds this. Hyerin leads the unit; Alex is in it. She has professional authority over him at the same moment she has this unresolved interpersonal flatness. Two registers, both off, in the same space.
 
+**The dance gap — she flags it, she doesn't teach it (decided 2026-12-06).** As unit lead, Hyerin is the first to see the gap in Yooyeon's dancing formally. She raises it once — the corridor conversation after rehearsal (`planning/research.md`, disclosure trigger 3): she asks, he gives a non-answer, she doesn't press. She does not become his coach. She isn't close enough to Yooyeon for one-on-one sessions to be natural; their bond is the Whiteface play, not intimacy. The choice not to press is the beat: she has officially seen the problem and decided to leave it alone. For a perfectionist whom disorder genuinely rattles, that restraint costs her something, and Alex can feel the cost. It is what stays with him. Who actually helps him catch up is Nakyoung (see `s07-nakyoung.md`). Hyerin, as lead, likely notices the pairing and the improvement — and may notice that the improvement comes without explanation.
+
 ---
 
 ## Relationship with Alex (as Yooyeon)
