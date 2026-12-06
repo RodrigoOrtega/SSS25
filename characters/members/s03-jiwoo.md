@@ -62,6 +62,12 @@ TBD beyond the vocal position. Her temperament makes her an easy presence — hi
 
   Whether they ever have a direct conversation about it, or whether the feeling eventually becomes something acted on, is open. There is no urgency on her end. She is not waiting, not building toward anything. She is simply here, with what she has.
 
+  **She believes she is settled — and mostly she is (decided 2026-12-06).** Everything above is Jiwoo's honest account of herself, and most days it is true. But the acceptance is also a way of keeping the stakes low: acting would mean pressure, and sudden pressure rattles her. Choosing "this is enough" is partly the calm conclusion of someone who did the math, and partly the self-protection of someone who does not do well when the ground moves. She does not see the second part.
+
+  **Where it doesn't hold — Yubin and Jiyeon.** Yubin's playful, physical dynamic with Jiyeon ("Kkaemulz" — Yubin keeps biting her) is where the settledness cracks. Jiwoo watches those moments from the outside and tries not to react to them. If something shows, it comes out the way her reactions usually do: as a laugh that arrives first, the right eye that doesn't twitch, a joke in place of the feeling. Neither Yubin nor Jiyeon knows. Jiwoo herself would probably call it nothing. (See `s08-yubin.md`, `s24-jiyeon.md`.)
+
+  **How the withdrawal works.** She does not withdraw from Yubin's company — they still spend most of their time together. What she holds back is the feeling: she gives the friendship everything except the one thing, and keeps that part of herself out of reach so the rest stays safe (cf. `s15-xinyu.md`, where Xinyu's opposite method is described).
+
   Yubin has no framework for what Jiwoo is carrying. She receives the friendship as friendship and attributes everything else to their particular closeness or to the register they have with each other. She is not oblivious generally — she simply has no reason to look.
 
 - **Chaeyeon (good friends, former roommates):** They shared the mint room before Yubin moved in. Jiwoo's description is "tika-taka on point" — constant natural back-and-forth, same energy level. She pranks Chaeyeon most frequently of anyone. Their bedtime routine when they were roommates was joking around until the end and then saying "Sweet Dreams~" before sleep. It is an easy, playful friendship that did not require the proximity to survive. What Jiwoo has with Chaeyeon is the version of closeness that does not complicate anything — warm, reliable, light.
@@ -80,6 +86,8 @@ Jiwoo's situation is an inversion of Seoyeon's: Seoyeon confessed and received a
 
 The practical constraint Jiwoo operates under is worth separating from the emotional one. The reason she does not act is not purely personal. The idol context adds a collective dimension that she takes seriously. This is not excessive caution — it is an accurate reading of how the economics work, and she has made a considered choice. She is not a person in denial. She is a person who has done the math and found the current situation livable, even good.
 
+*Addendum (2026-12-06):* Both of those are true — and they are not the whole picture. The math is real, but so is the comfort of low stakes for someone whom pressure rattles. Her settledness holds most of the time and cracks at a specific edge (Yubin with Jiyeon). Seoyeon's is grief wearing management; Jiwoo's is clarity wearing acceptance — and the acceptance has a seam she doesn't look at.
+
 ---
 
 ## Relationship with Alex (as Yooyeon)
@@ -94,7 +102,7 @@ The practical constraint Jiwoo operates under is worth separating from the emoti
 
 - **Arc position:** Pre-story
 - **Group context (Day 0):** S3; participated in ASSEMBLE24 (May 2024), promotions recently wrapped. +(KR)ystal Eyes unit member. EVOLution unit member. Zenith orbital unit. Lives in **Spring haus** (Floor 4) with Alex/Yooyeon, Nakyoung, Kotone, Xinyu, Mayu.
-- **Emotional state:** Settled. The feeling for Yubin is present and named to herself; it does not press on her. She is not waiting for anything to change.
+- **Emotional state:** Settled. The feeling for Yubin is present and named to herself; it does not press on her. She is not waiting for anything to change. — As she sees it. The exception is the Yubin–Jiyeon dynamic, which she tries not to react to.
 - **Relationship to Alex at this point:** —
 - **What she knows:** —
 
@@ -102,7 +110,7 @@ The practical constraint Jiwoo operates under is worth separating from the emoti
 
 ## Faction (Post-Reveal)
 
-**Middle A.** Her INFP depth means the betrayal of trust runs real — the EVOLution intimacy was not nothing. But she also has a temperament that has already settled one unresolved thing (the Yubin feeling) by deciding the situation is what it is and finding it livable. She applies that same capacity to this. She does not reach contempt. She holds a complicated grief and stays in the middle while she processes it.
+**Middle A.** Her INFP depth means the betrayal of trust runs real — the EVOLution intimacy was not nothing. But she also has a temperament that has already settled one unresolved thing (the Yubin feeling) by deciding the situation is what it is and finding it livable. She applies that same capacity to this — and it may hold the same way, mostly, with seams she doesn't look at. She does not reach contempt. She holds a complicated grief and stays in the middle while she processes it.
 
 She was Alex's pre-reveal housemate — Spring haus. She lived with him, noticed things were wrong, and held those observations without broadcasting them. When the group meeting arrives she has weeks of accumulated data she's been sitting with alone. She is one of the very few middle members who already knows something was wrong before being told. What she does with that distinction is open.
 
@@ -118,6 +126,8 @@ Yubin (her closest person) is in the enemy haus. The haus separation doesn't cha
 - Open question: Does anyone in the group have a read on Jiwoo's feeling for Yubin, even partly? Or is it fully invisible? Chaeyeon is the most likely candidate — she was their roommate before Yubin was.
 - ~~Open question: What does Jiwoo's relationship with Yooyeon look like pre-swap?~~ Partly answered 2026-12-06: a more serious register than her friendships with Yubin or Chaeyeon — no teasing, quiet respect, not super serious. Still open: what they talk about, and whether Jiwoo ever brought Yooyeon something private.
 - Open question: How does the Yubin haus separation affect Jiwoo in Arc 5 — does she move toward the enemy haus to maintain proximity, does the distance accumulate, or does she find a way to hold both?
+- Open question: Is there a moment where the settledness visibly fails — someone sees the laugh arrive without the eye twitch during a Yubin–Jiyeon moment? Chaeyeon is the likeliest witness. Could Alex, who reads people for a living now, be the one to see it — without knowing what he's seeing?
+- Open question: The haus split puts Yubin in the enemy haus. With daily proximity gone, does the "this is enough" hold up when "this" gets smaller?
 - The baking and the ice hockey are both available as Arc 3 texture — small moments of gap between who the group thinks they know and who they actually are.
 
 ---
