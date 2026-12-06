@@ -158,10 +158,13 @@
 - Does she believe Yooyeon suppressed real feelings, or that the parents-won't-approve answer was a softer no?
 - Has she been in a relationship with anyone since the confession?
 - Does she find out about the romantic history in the same scene where Alex tells her the truth, or did she already know Alex didn't know?
+- What did her attempts to reopen it look like, and how did Yooyeon deflect each time? How many before she stopped trying directly?
+- Was competition part of how she and Yooyeon were close early on, and does it still surface between them?
 
 ### Yooyeon
 - Does her perspective ever become accessible in any form — any trace, any evidence of what she actually felt about Seoyeon? Or does it remain permanently unknown?
 - Where is she during the swap? What is she experiencing?
+- Why did she avoid "the talk" with Seoyeon — and was avoidance her general way of handling what she couldn't resolve?
 
 ### First Discoverer (identity TBD)
 - Who is it?
@@ -267,3 +270,5 @@
 | Does Alex go to breakfast? | Yes. Not because he's ready — because not going costs more. Staying behind the door requires a second performance (an excuse) with Mayu's care reflex already activated. Going requires appearing and eating eggs. The cost calculation is not close. His INTP information-gathering pull also operates: the kitchen gives him data (who is in the haus, what a morning here looks like). | 2026-04-20 |
 | Phone access on Day 0 | Accessed at breakfast when asked about schedule — natural trigger, not a dramatic beat. Touch ID unlocks on his thumb (her biometric data is now his — first time the body does something useful for him). Calendar mostly clear; one note at end of week about Visionary Vision Gravity announcement. He does not know what a Gravity is precisely; does not ask (risk of exposure); files for private research. Answer at table: "Nothing today." | 2026-04-20 |
 | Naming conventions — how members address Yooyeon | Documented in full. See `planning/naming-conventions.md`. Key forms: Yooyeon unnie (standard), Yooyeonni (casual contraction), Unnie alone (Nakyoung and close members), Yooyeon-i (affectionate), Yuyu (Hayeon only), Yuni (Nien or Lynn TBD), Yooyeon-a (Seoyeon exclusively — same-age marker, co-leader closeness). | 2026-04-20 |
+| Seoyeon's silence about the confession — her nature or against it? | Against her nature. She is a fixer by instinct; she hasn't fixed this because she doesn't know how. Yooyeon had part in it by avoiding "the talk" (deflections, excuses). Alex unknowingly continues the same deflection after the swap. | 2026-12-06 |
+| Is Seoyeon competitive? | Yes, very — visible, everyday trait with a cold, calculating streak. Yooyeon is competitive too but with less drive and energy. Show Seoyeon's competitive side in a harmless Arc 3 scene before Arc 4 turns it on Alex. | 2026-12-06 |

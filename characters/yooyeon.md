@@ -17,6 +17,7 @@
 > Fill in from research and as Arc 0 establishes Alex's knowledge of her.
 
 - **Known traits:** Intelligent, observant, composed. Older-sister energy — a presence that is calm enough to make rooms feel steadier. Rarely the most visible member but consistently present. Not known for emotional display or crying in public; the composure reads as settled rather than cold.
+- **Competitive, at a lower burn:** Competitive in her own way — she likes winning and thinks her way toward it — but with less drive and less social energy than Seoyeon. Seoyeon pushes; Yooyeon calculates and can let a round go. (Decided 2026-12-06. The SSSidekick fan profile rates her drive higher than Seoyeon's; our version deliberately differs.)
 - **Role in the group:** Informal emotional anchor. The person members bring private things to — not the one who manages schedules or interfaces with management (that is Seoyeon), but the one whose door is open. The group's emotional infrastructure runs partly through her without this being named or performed. She is the oldest member by age; the role fit naturally onto that.
 - **How members address her:** See `planning/naming-conventions.md` for the full reference. Each member uses a specific form based on their personality and closeness. Seoyeon's form (Yooyeon-a) is unique and carries particular weight in scenes.
 - **Public image:** TBD — further development needed for the gap between public persona and private person that Alex will discover in Arc 2.
@@ -37,6 +38,20 @@
 > - What specific degree was she pursuing? What field? This affects what her parents' expectations felt like and how Alex discovers it through her materials in Arc 2.
 > - Did any members know the full extent of the university situation, or was it managed quietly? If any knew, who — and how does Alex encounter that knowledge?
 > - How close was she to resolving it — was she near finishing, or was the gap still large?
+
+---
+
+## Her Side of the Seoyeon Silence (Pre-Swap)
+
+> Established 2026-12-06. Full history in `characters/members/s01-seoyeon.md`.
+
+- **She avoided "the talk."** After the confession and the fight, the thing between them stayed unresolved partly because of Yooyeon. When Seoyeon tried to come back to it, Yooyeon deflected — avoided the conversation, put up an excuse, or several over time. Seoyeon, whose instinct is to fix things, was left without a way in.
+- **Why she deflected is not decided.** It connects directly to the unanswered question of whether she felt something and suppressed it or used her parents as a softer no. Avoidance fits both readings — and fits the pattern of the university pressure, another situation she was carrying without resolving.
+- **What it means for Alex:** He inherits the avoidance as a habit he doesn't know she had. His own deflections continue it seamlessly, which is why Seoyeon can't tell when Yooyeon stopped and he started.
+
+> **TO CONTINUE:**
+> - Was avoidance her general way of handling things she couldn't resolve (the parents, the degree, Seoyeon), or specific to Seoyeon?
+> - Did she ever come close to having the talk — start it and back out?
 
 ---
 
