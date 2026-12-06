@@ -50,7 +50,7 @@ The most reliable all-rounder. Not the vocal ceiling, not the dance lead — the
 
 ## Relationships
 
-- **Yooyeon (close, "Peachez"):** A well-documented pairing within the group — fans associate both of them with peach imagery, and it fits something real about the dynamic. They share EVOLution, the Sun orbital unit, and the 5Kimz friend group. The closeness is not just unit proximity; they have a genuine warmth with each other. Haus assignment TBD — proximity in daily life will depend on how the building arrangements fall. Regardless, they move in overlapping circles frequently enough that Alex will encounter her early.
+- **Yooyeon (close, "Peachez"):** A well-documented pairing within the group — fans associate both of them with peach imagery, and it fits something real about the dynamic. They share EVOLution, the Sun orbital unit, and the 5Kimz friend group. The closeness is not just unit proximity; they have a genuine warmth with each other. Different hauses pre-reveal (Chaeyeon in Autumn, Floor 3; Yooyeon in Spring, Floor 4), so their contact is through units and schedules rather than daily domestic life. They move in overlapping circles frequently enough that Alex will encounter her early.
 
 - **Jiwoo (close, former roommates, "JiGwyeChae"):** The pairing name is Jiwoo's words describing herself as the one being pestered by Chaeyeon — which is accurate. Chaeyeon drives that dynamic. They were roommates in the mint room before Yubin moved in; their tika-taka was immediately natural, same energy level, and survived the change in living situation. Chaeyeon was the one who sought the closeness quickly, and Jiwoo received it without friction.
 
@@ -90,8 +90,6 @@ This makes her a specific kind of witness for Alex. She is not the most emotiona
 
 ---
 
-## TO CONTINUE
-
 ## Faction (Post-Reveal)
 
 **Middle A.** Nothing in her ESFP processing generates sustained enemy-faction contempt. What she does carry is the specific sting of not catching what she was positioned to catch: she knows what performing looks like, and the Peachez friendship has now been retroactively reframed as a performance she didn't read. That produces a complicated, specific grief — not disgust. Her ESFP fast processing means she moves through the acute phase relatively quickly. She will be one of the earlier middle members to find a way to coexist without hostility.
@@ -105,7 +103,7 @@ Living in Middle A alongside Jiwoo — her closest friend — means the haus is 
 - Open question: What specifically has Chaeyeon noticed about Jiwoo and Yubin — is it behavioral, or something more ambient? Does she have a word for it even privately, or just a sense?
 - Open question: Her pre-tripleS career is extensive and she has spoken about what early debut cost her. How much of that sits in her now — is it integrated, something she has processed, or something that surfaces in specific moments?
 - Open question: Does Chaeyeon ever have a direct moment with Alex — one where her experience reading performance produces a specific exchange — or does that observation stay internal?
-- Haus assignment TBD — will affect how much daily proximity she has with Alex in Arcs 1–3.
+- ~~Haus assignment TBD~~ Resolved: Autumn haus pre-reveal (not with Alex); Summer (Middle A) post-reveal. Her proximity to Alex in Arcs 1–3 runs through EVOLution, Sun, and 5Kimz, not the haus.
 - Broader group role and Yooyeon relationship depth TBD.
 
 ---
