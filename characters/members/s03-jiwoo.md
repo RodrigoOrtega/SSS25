@@ -68,6 +68,12 @@ TBD beyond the vocal position. Her temperament makes her an easy presence — hi
 
 ---
 
+- **Yooyeon (EVOLution, Spring haus — a more serious register; decided 2026-12-06):** Not a teasing friendship. With Yubin and Chaeyeon, Jiwoo is the prankster and the laugh; with Yooyeon she is a notch more serious. Not formal or distant — they are friends, housemates, unit-mates — but Jiwoo doesn't poke at Yooyeon the way she pokes at the people she plays with. There is a quiet respect in it, consistent with her using the complete form *Yooyeon unnie* (see `planning/naming-conventions.md`). Yooyeon is someone she talks to rather than plays with. (Texture still open: what they actually talk about, and whether Jiwoo ever brought Yooyeon something private, as members do.)
+
+  **What this means for Alex:** He doesn't have to answer a teasing rhythm with her, which makes Jiwoo one of the easier members to pass with. The risk with her is quieter — conversation, not play. A friend who talks to you seriously notices when your answers change in substance, not just in tone.
+
+---
+
 ## Thematic Note
 
 Jiwoo's situation is an inversion of Seoyeon's: Seoyeon confessed and received an unanswered question in return. Jiwoo has not said anything and may not. Both are carrying something for a person they are close to — but through completely different postures. Seoyeon's is grief wearing management. Jiwoo's is clarity wearing acceptance. Neither has resolved what they're holding.
@@ -110,7 +116,7 @@ Yubin (her closest person) is in the enemy haus. The haus separation doesn't cha
 
 - Open question: Does Jiwoo have any read on the Seoyeon-Yooyeon drift, even partial? She is in EVOLution with both of them; she may have observed the distance without knowing its cause.
 - Open question: Does anyone in the group have a read on Jiwoo's feeling for Yubin, even partly? Or is it fully invisible? Chaeyeon is the most likely candidate — she was their roommate before Yubin was.
-- Open question: What does Jiwoo's relationship with Yooyeon look like pre-swap? They share EVOLution; it is not a distant relationship, but how close is it specifically?
+- ~~Open question: What does Jiwoo's relationship with Yooyeon look like pre-swap?~~ Partly answered 2026-12-06: a more serious register than her friendships with Yubin or Chaeyeon — no teasing, quiet respect, not super serious. Still open: what they talk about, and whether Jiwoo ever brought Yooyeon something private.
 - Open question: How does the Yubin haus separation affect Jiwoo in Arc 5 — does she move toward the enemy haus to maintain proximity, does the distance accumulate, or does she find a way to hold both?
 - The baking and the ice hockey are both available as Arc 3 texture — small moments of gap between who the group thinks they know and who they actually are.
 
