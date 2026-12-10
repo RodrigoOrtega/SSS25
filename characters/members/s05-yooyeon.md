@@ -33,7 +33,7 @@
 - **Chaeyeon ("Peachez"):** Close. Chaeyeon treats Yooyeon as a confidant — brings her indecisiveness to think it through, and curls up next to her to say what she's feeling ("hey unnie, I'm feeling down because…"). Yooyeon has a soft spot for her and makes sure she gets everything out until she feels better — listening, not solutions, not mothering. See `s04-chaeyeon.md`. (Decided 2026-12-06.)
 - **Jiwoo:** Friends, EVOLution and Spring haus. A more serious register than Jiwoo's playful friendships — Jiwoo doesn't tease Yooyeon; there is quiet respect in it, without being formal. See `s03-jiwoo.md`. (Decided 2026-12-06.)
 - **Kotone:** Friends. TBD — establish depth and texture when Kotone's profile is developed.
-- **Nakyoung:** Friends. TBD — establish depth and texture when Nakyoung's profile is developed.
+- **Nakyoung:** Close friends. Nakyoung is where Yooyeon rests (see Emotional anchor above), and Yooyeon is gentlest with her in return — Nakyoung needs her to be soft and to take care of her feelings. Full texture in `s07-nakyoung.md`.
 - **Soomin:** Yooyeon genuinely finds her adorable — something like a mother with a daughter — and has much more patience with her than with most people. Not effort; real fondness. Soomin admires her for that patience. See `s06-soomin.md`. (Decided 2026-12-10.)
 
 ---
