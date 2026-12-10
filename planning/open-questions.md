@@ -282,3 +282,5 @@
 | Why is Yooyeon the anchor? | By reasoning, not temperament: she's the oldest, it's the option that makes most sense, so she feels she needs to. Mirrors Alex's resigned logic (oldest/anchor vs youngest/caretaker). | 2026-12-06 |
 | Is Yooyeon direct? | Yes by nature, and she calibrates by person: soft with Nakyoung (takes care of her feelings), plainer with rational people like Seoyeon and Sohyun. Makes her avoidance of the talk with Seoyeon stand out. | 2026-12-06 |
 | Yooyeon's main humor register | Deadpan — dry jokes that sound like verdicts. Gives Alex camouflage in group banter (his flatness reads as her humor); fails wherever warmth is expected, and over time because his flatness has no joke inside. | 2026-12-09 |
+| Soomin — does she notice walls? | No. Quiet moments and personal walls barely register; she asks ("am I too much?") and goes by the answer instead. Kept simple. | 2026-12-10 |
+| Yooyeon's patience with Soomin | Genuine, not effort: Yooyeon finds her adorable, motherly fondness, much more patience with her than with most. | 2026-12-10 |

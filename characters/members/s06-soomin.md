@@ -17,9 +17,12 @@
 - **MBTI:** ENTP — Quick, outspoken, generates energy and situations; notices her own patterns even when that awareness doesn't produce behavioral change; dislikes routine. The chattiness, the mischief, and the self-aware checking-in all fit.
 - **Personality:** Chatty and warm, with a tendency to fill any silence she's in. Flirts lightly with members — not with intent, more as a default register of affection; it is part of how she shows she likes someone. She has a playful streak: light pranks, low-stakes mischief, the kind of humor that lands because it is affectionate rather than sharp. She is not subtle. She doesn't especially try to be. Her chattiness resembles Yeonji's on the surface — both fill the room with words — but the engine is different. Yeonji's output comes from internal association processing outward; Soomin is simply energized by people. Put Yeonji in a quiet room alone and she is fine. Put Soomin there and she is restless.
 - **Self-awareness:** She knows she can be a lot. She checks in with members about it — a genuine, recurring habit, not performative. She wants to know she isn't crossing a line. She rarely actually tones it down when reassured; the checking-in functions more as permission than as recalibration. The members have been fond of her long enough that they receive it as one of her antics — the checking-in itself included.
+- **She can't read walls — so she asks (decided 2026-12-10):** Quiet moments and personal walls barely register to her. The checking-in is how she gets around that: instead of reading how someone is reacting, she asks — "am I too much?" — and goes by the answer. She isn't watching the room; she's listening to the reply. This is the whole mechanism, kept simple on purpose.
 - **Daily circle:** She spends most of her time with Hyerin, Chaewon, Hayeon, and Yeonji. These are her default companions — the people she moves through the day with in the loose, unscheduled time between obligations.
 - **Role in the group:** TBD — expand as arc develops.
 - **Relationship with Yooyeon (pre-swap):** She admires Yooyeon. There is something specific in how she relates to her — not just friendly closeness, but genuine regard, a looking-up quality. Yooyeon is among the very few members who receives Soomin's full energy with complete patience; most people hit a saturation point she doesn't. That patience has registered with Soomin, even if she has never named it aloud. Yooyeon is older — the same-age ease Soomin has with Hyerin doesn't apply here. The admiration has a directional quality: Soomin toward Yooyeon, not mutual in the same register.
+
+  **Yooyeon's side (decided 2026-12-10):** The patience is genuine, not effort. Yooyeon finds Soomin adorable — something like a mother with a daughter — and has much more patience with her than with most people. Soomin's full-volume energy doesn't drain her the way it would from someone else; it charms her. So the group's "daughter" fiction (below) is not only fanservice on Yooyeon's end: the fondness underneath it is real.
 
 ### Relationships
 
@@ -31,7 +34,7 @@
 
 ## Thematic Note
 
-Soomin will be one of the early stress-tests for Alex in Arc 3: she is in the habit of being received a certain way, and she monitors whether that reception changes. If he handles her differently — shorter, more distant, less fluent in the warmth Yooyeon extended — she will notice. Not as suspicion at first. As a small wrongness she'll try to compensate for by being more of herself.
+Soomin will be one of the early stress-tests for Alex in Arc 3: she is in the habit of being received a certain way, and she monitors whether that reception changes — not by reading him, but by asking. *"Yooyeon unnie, am I being too much?"* — and Alex has to answer in words. He can't hide in silence with her; she asks for a reply. And what she is checking for is the one thing Yooyeon gave her most freely: fond, unlimited patience. Alex finds her draining. That is exactly the gap she will feel. If he handles her differently — shorter, more distant, less fluent in the warmth Yooyeon extended — she will notice. Not as suspicion at first. As a small wrongness she'll try to compensate for by being more of herself.
 
 ---
 

@@ -34,13 +34,13 @@
 - **Jiwoo:** Friends, EVOLution and Spring haus. A more serious register than Jiwoo's playful friendships — Jiwoo doesn't tease Yooyeon; there is quiet respect in it, without being formal. See `s03-jiwoo.md`. (Decided 2026-12-06.)
 - **Kotone:** Friends. TBD — establish depth and texture when Kotone's profile is developed.
 - **Nakyoung:** Friends. TBD — establish depth and texture when Nakyoung's profile is developed.
-- **Soomin:** Friends. TBD — establish depth and texture when Soomin's profile is developed.
+- **Soomin:** Yooyeon genuinely finds her adorable — something like a mother with a daughter — and has much more patience with her than with most people. Not effort; real fondness. Soomin admires her for that patience. See `s06-soomin.md`. (Decided 2026-12-10.)
 
 ---
 
 ## TO CONTINUE
 
-- The relationships with Kotone, Nakyoung, and Soomin are noted as friendships but have no texture yet. These need to be developed — particularly because they determine which members have the most intimate reference point for "Yooyeon" after the swap, and will therefore be among the first to sense something is wrong.
+- The relationships with Kotone, Nakyoung, and Soomin are noted as friendships but have no texture yet. (Update: Soomin's texture established 2026-12-10; Nakyoung's partly, 2026-12-06.) These need to be developed — particularly because they determine which members have the most intimate reference point for "Yooyeon" after the swap, and will therefore be among the first to sense something is wrong.
 - Yooyeon's broader personality, public image, and private world are all in `characters/yooyeon.md` and remain largely TBD.
 - ~~Open question: Is deadpan her main humor register?~~ Yes (2026-12-09). Still open: who is the first to notice that "Yooyeon's" deadpan has gone empty — and does Alex ever learn to put a joke inside it?
 - Open question: The per-person directness map — beyond Nakyoung (soft), Seoyeon and Sohyun (plain), where does everyone else sit? Alex has no map at all; whoever he gets wrong first (too blunt with a soft one, too gentle with a plain one) is a leak.
