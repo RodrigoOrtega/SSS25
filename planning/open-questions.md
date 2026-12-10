@@ -165,6 +165,8 @@
 - Does her perspective ever become accessible in any form — any trace, any evidence of what she actually felt about Seoyeon? Or does it remain permanently unknown?
 - Where is she during the swap? What is she experiencing?
 - Why did she avoid "the talk" with Seoyeon — and was avoidance her general way of handling what she couldn't resolve?
+- Is deadpan her main humor register — and does it give Alex camouflage in banter?
+- Does Alex ever recognize the birth-order parallel (oldest/anchor vs youngest/caretaker)? If he does, how to keep it from becoming the empathy payoff the story avoids?
 
 ### First Discoverer (identity TBD)
 - Who is it?
@@ -278,3 +280,5 @@
 | Jiwoo–Yooyeon pre-swap register | More serious than her playful friendships (Yubin, Chaeyeon): no teasing, quiet respect, not super serious. | 2026-12-06 |
 | Chaeyeon — does she notice who's left out? | Yes. She tries to make everyone feel included, but only pulls in people who look like they want it — an offer, never forceful. Radar comes from her own private shyness. | 2026-12-06 |
 | Peachez (Chaeyeon–Yooyeon) texture | Chaeyeon sees Yooyeon as a confidant: brings her indecisiveness and her feelings, curls up and says them. Yooyeon has a soft spot for her and listens until she's gotten everything out — no solutions, no mothering. (Also: "5Kimz" is only a fan surname grouping, not a real friend group.) | 2026-12-06 |
+| Why is Yooyeon the anchor? | By reasoning, not temperament: she's the oldest, it's the option that makes most sense, so she feels she needs to. Mirrors Alex's resigned logic (oldest/anchor vs youngest/caretaker). | 2026-12-06 |
+| Is Yooyeon direct? | Yes by nature, and she calibrates by person: soft with Nakyoung (takes care of her feelings), plainer with rational people like Seoyeon and Sohyun. Makes her avoidance of the talk with Seoyeon stand out. | 2026-12-06 |
