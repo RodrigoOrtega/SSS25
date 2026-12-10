@@ -22,7 +22,8 @@
 - **How members address her:** See `planning/naming-conventions.md` for the full reference. Each member uses a specific form based on their personality and closeness. Seoyeon's form (Yooyeon-a) is unique and carries particular weight in scenes.
 - **Rational by nature, anchor by reasoning (decided 2026-12-06):** Her analytical mind is also what made her the anchor: as the oldest, it is the role that makes sense, so she takes it, feeling she needs to. The reasoning mirrors Alex's own resigned logic. See `characters/members/s05-yooyeon.md`.
 - **Directness adjusted per person (decided 2026-12-06):** Direct by nature, but she calibrates — soft with Nakyoung, plainer with rational people like Seoyeon and Sohyun. See `s05-yooyeon.md`.
-- **Public image:** TBD — further development needed for the gap between public persona and private person that Alex will discover in Arc 2. (Candidate, from the SSSidekick fan profile: the "deadpan analyst" — dry jokes that sound like verdicts, analytical, not much for small talk. Not adopted yet.)
+- **Public image:** TBD — further development needed for the gap between public persona and private person that Alex will discover in Arc 2. (Candidate, from the SSSidekick fan profile: the "deadpan analyst" — dry jokes that sound like verdicts, analytical, not much for small talk. The deadpan humor is adopted (2026-12-09); the rest of the public-image framing is not yet.)
+- **Humor:** Deadpan is her main register — dry jokes delivered as verdicts. See `characters/members/s05-yooyeon.md` for what this means for Alex.
 - **Alex's prior perception of her:** Casual, secondhand. He knows she's beautiful and from what he watched of Badge War Season 1, came away with the impression that she's also genuinely smart. That impression has stayed loosely. Nothing deeper. The gap between that thin perception and the reality of her life — her relationships, her private world, her inner texture — is load-bearing for Arc 2.
 
 ---
