@@ -192,6 +192,12 @@ Listed in unit groupings for reference. Full profiles in `characters/members/`.
 
 > Note: members participate in multiple units simultaneously (e.g., Jiyeon is in both Glow and Visionary Vision as of Day 0). Unit rosters as of the story setting date.
 
+### Member Family Notes
+
+**Nakyoung (S7) and BIBI** (researched 2026-12-12): Nakyoung's older biological sister is the solo singer BIBI (born Kim Hyung-seo, 27 September 1998), known for "Bam Yang Gang." Both grew up in Ulsan. On *Knowing Bros*, BIBI said she had been against her sister becoming an idol and urged her to study instead; Nakyoung has said the pushback made her want it even more, and that her sister influenced her to become a girl group member. They fought a lot as children (the only two daughters). In June 2024 Nakyoung hesitated when asked how BIBI had helped her, then said they support each other; later she said there are no downsides to being known as BIBI's sister. She is embarrassed when BIBI gets too excited. Sources: kpopstarz (June 2024), Koreaboo, allkpop (Jan 2025), kbizoom, Wikipedia (Bibi). Some sites give Nakyoung's birth name as Kim Jun-seo; unverified.
+
+**For this story:** the user's framing (2026-12-12) is that BIBI is Nakyoung's role model, and Nakyoung tries to shine in the ways she does best — dance above all. See `characters/members/s07-nakyoung.md`.
+
 ### Group Dynamics Notes
 - tripleS is a 24-member group under MODHAUS with a rotating sub-unit ("DIMENSION") system — fans (**WAV**, 웨이브) vote on unit formations and other decisions through Gravity on the Cosmo app
 - Members have distinct personalities and public personas
