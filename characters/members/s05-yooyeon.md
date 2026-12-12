@@ -44,6 +44,7 @@
 - Yooyeon's broader personality, public image, and private world are all in `characters/yooyeon.md` and remain largely TBD.
 - ~~Open question: Is deadpan her main humor register?~~ Yes (2026-12-09). Still open: who is the first to notice that "Yooyeon's" deadpan has gone empty — and does Alex ever learn to put a joke inside it?
 - Open question: The per-person directness map — beyond Nakyoung (soft), Seoyeon and Sohyun (plain), where does everyone else sit? Alex has no map at all; whoever he gets wrong first (too blunt with a soft one, too gentle with a plain one) is a leak.
+- Open question: Where does Yooyeon sit in the group's dance distribution (`worldbuilding/triples-world.md`, "The Dancers")? What kind of moves or parts were naturally hers? Whatever it was, Alex can't do it — and the dancers who distribute parts by strength will notice the strength is gone.
 - Open question: Does Yooyeon ever question the anchor role, privately — or has she reasoned it into place so thoroughly that she never asks whether she wants it? (Alex has never asked what he actually wanted either.)
 
 ---

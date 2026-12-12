@@ -291,3 +291,5 @@
 | Nakyoung's tier | Moved from scene-presence to arc-level. Arc not yet defined; seeds recorded in `planning/subplots.md` (subplot 7). Arc-level slots: Kotone, Mayu, Seoyeon, Nakyoung — 0–1 left. | 2026-12-12 |
 | Yubin — loud or dry? | Often loud with the members (physical, whole-body laughter); cool attitude toward the public and fans. Yooyeon/Alex gets the loud side. | 2026-12-12 |
 | Is Yubin competitive? | Yes — tries to win, but not all-or-nothing like Seoyeon. | 2026-12-12 |
+| Kaede — loud or quiet? | Calm and fairly quiet day to day; loud in bursts on stage and mid-game. | 2026-12-12 |
+| Hierarchy among the dancers | None — everyone knows who the strong dancers are, no ranking or competition. Parts distributed by strengths: Nakyoung all-rounder (and arranger), Kaede and Kotone boy-group-style, Jiyeon soft/ballet moves. Recorded in `worldbuilding/triples-world.md`. | 2026-12-12 |

@@ -58,6 +58,15 @@ Summary: four hauses of 6 members each, named after seasons (Spring / Summer / A
 - Who manages their daily schedule? (Agency staff, personal managers?)
 - What is expected of a member on a non-performance day vs. a schedule day?
 
+### The Dancers (decided 2026-12-12)
+Everyone in the group knows there is a set of members who are really strong dancers. There is **no ranking among them and no competition** — nobody argues about who is the lead, who is the best, or who has to be listened to. Parts and responsibilities are distributed by who does what best:
+- **Nakyoung** — the all-rounder ("one for all"). Also the one who often arranges or changes choreography depending on how many members are present and whether they know the dance.
+- **Kaede** and **Kotone** — especially good at boy-group-style dances.
+- **Jiyeon** — ballet-trained; she knows how to do the soft moves certain songs need.
+- Others (e.g. Yubin) hold their own; the list is not exhaustive.
+
+Within a unit, the distribution happens naturally, by strengths, not by status. For Alex this matters in two ways: he walks into a dance room where several people read bodies expertly, each through a different lens; and Yooyeon had her own place in this distribution, which he doesn't know (open — see `characters/members/s05-yooyeon.md`).
+
 ### Internal Relationships
 - Which members are closest to Yooyeon? This determines who will notice changes in "her" first.
 - Are there any notable tensions or dynamics within the group Alex would be walking into?

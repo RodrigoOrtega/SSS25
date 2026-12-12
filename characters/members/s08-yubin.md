@@ -18,7 +18,7 @@
 
 Strong performer, selected for Visionary Vision — the group's dance-focused unit — which reflects her capability. On stage she is documented as transforming noticeably: the self-contained, low-key person off stage becomes someone with a different quality of presence in performance. Members and observers have noted it explicitly. This is not effort she broadcasts; it simply happens when the context shifts.
 
-She is not the group's strongest dancer overall — Kaede, for instance, sits above her by most accounts. But she holds her own in a dance-focused unit, which is the relevant measure.
+She is not the group's strongest dancer overall — Kaede, for instance, sits above her by most accounts. But she holds her own in a dance-focused unit, which is the relevant measure. (Note 2026-12-12: inside the group there is no ranking or competition among the dancers; "above her" is an outside comparison. See `worldbuilding/triples-world.md`, "The Dancers.")
 
 ### Personality
 
