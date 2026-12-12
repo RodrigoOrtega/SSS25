@@ -289,3 +289,5 @@
 | Nakyoung — guarded or open? | Shyer with people she doesn't know, but not hiding — takes a while, then opens up. The group is long past that point. | 2026-12-12 |
 | Nakyoung's drive | BIBI (older sister, solo singer) is her role model; Nakyoung shines in her own way — dance. One of the best dancers; adapts choreography to headcount and who knows the dance. Lets her rearrange the dance around Alex. | 2026-12-12 |
 | Nakyoung's tier | Moved from scene-presence to arc-level. Arc not yet defined; seeds recorded in `planning/subplots.md` (subplot 7). Arc-level slots: Kotone, Mayu, Seoyeon, Nakyoung — 0–1 left. | 2026-12-12 |
+| Yubin — loud or dry? | Often loud with the members (physical, whole-body laughter); cool attitude toward the public and fans. Yooyeon/Alex gets the loud side. | 2026-12-12 |
+| Is Yubin competitive? | Yes — tries to win, but not all-or-nothing like Seoyeon. | 2026-12-12 |

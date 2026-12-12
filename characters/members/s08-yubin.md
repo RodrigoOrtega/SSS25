@@ -26,6 +26,10 @@ ISTP in practice: self-contained, precise, does not fill space she doesn't need 
 
 The Queen Eyez naming moment is the clearest single snapshot of how she operates: Hyerin suggested "Big Eyez" as their pairing name; Yubin said her eyes aren't that big, so it became "Queen Eyez." She did not accommodate the flattery. The accurate version was better.
 
+**Two registers — loud with the members, cool with the public (decided 2026-12-12).** The self-contained, dry, low-voiced Yubin described above is mostly the face she shows the public and the fans: a cool attitude, precise, not filling space. With the members it is often the opposite — she is loud. Physical, whole-body laughter, biting Jiyeon, using Jiwoo as a body pillow, being the thing Hyerin is reacting to. The dry one-liners still happen inside the group, but they sit in a much louder person. This resolves an inconsistency the file used to carry: the "self-contained ISTP" and the Best Entertainer / biter / Hyerin's Auguste are the same person in two rooms. (Cross-checked against the SSSidekick fan profile, "Fierce livewire.")
+
+**Competitive, but not all-or-nothing (decided 2026-12-12).** She is competitive and will try to win. But it isn't Seoyeon's all-or-nothing intensity: Yubin plays hard and lets it go when it's over. Seoyeon has the cold, calculating streak; Yubin has the loud, fun one. (Yooyeon, for comparison, calculates at a lower burn.)
+
 Physical tells: her ears turn red easily. She uses people she is comfortable with as body pillows — Jiwoo specifically is documented as one.
 
 Hobbies: needle felting and acting. Both are solitary or absorbing pursuits, consistent with someone who recharges through focused, self-directed activity. She competed on a children's cooking show (I Am Chef) as a child and ranked in the top three, so cooking is a genuine long-standing skill, not an idol talking point. She dislikes carrots. Tteokbokki is her favorite food.
@@ -82,7 +86,9 @@ Yubin is at the center of several dynamics she cannot see. She is the person Jiw
 
 None of this makes her oblivious — it makes her someone who does not have a reason to look. She is self-contained, not self-absorbed. The things she cannot see are invisible because nobody has shown them to her.
 
-For Alex, she is the low-stakes recurring presence who is most likely to catch something through accumulated contact rather than a single moment of recognition. She does not watch for emotional texture. But she is precise, and imprecision accumulates.
+For Alex, she is the low-stakes recurring presence who is most likely to catch something through accumulated contact rather than a single moment of recognition.
+
+**Alex gets the loud Yubin.** Yooyeon is a member, so she is on the inside of the line — Alex inherits the loud, physical register, not the cool public one. That means being grabbed, leaned on, laughed at full volume beside, possibly pulled into games she plays to win. For someone whose defenses are calibrated against physical closeness he didn't initiate, this is constant low-level exposure. And the grandma-joke ease Yooyeon had — answering Yubin's noise with deadpan — is exactly the register he can half-fake (flat passes for deadpan) but can't fill (no joke inside). She does not watch for emotional texture. But she is precise, and imprecision accumulates.
 
 ---
 
@@ -106,7 +112,7 @@ For Alex, she is the low-stakes recurring presence who is most likely to catch s
 
 ## Faction (Post-Reveal)
 
-**Enemy.** Her position is ISTP-flavored: she doesn't shout it, she settles into it. She was in the original eight — the members who have been together longest. The timeline of deception she has personally lived through is the longest of any enemy member outside Seoyeon. The "2Yooz" warmth, real and longstanding, has been revealed as misdirected for months. She goes very still in the meeting room. She doesn't cry or confront. In the days after, when the positions harden, hers is quiet and durable: *this happened in my space and it was wrong.* Not dramatic disgust — settled wrongness that does not revise easily.
+**Enemy.** Her position is ISTP-flavored: she doesn't shout it, she settles into it. She was in the original eight — the members who have been together longest. The timeline of deception she has personally lived through is the longest of any enemy member outside Seoyeon. The "2Yooz" warmth, real and longstanding, has been revealed as misdirected for months. She goes very still in the meeting room — and because with the members she is usually loud, the stillness is the most visible change in the room. She doesn't cry or confront. In the days after, when the positions harden, hers is quiet and durable: *this happened in my space and it was wrong.* Not dramatic disgust — settled wrongness that does not revise easily.
 
 Jiwoo (her closest person) is in Middle A. The haus separation adds a specific cost. Yubin has no framework for what Jiwoo carries for her; the haus split puts daily distance between them that is not about their friendship but will affect it.
 
