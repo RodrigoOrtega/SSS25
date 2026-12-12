@@ -284,3 +284,5 @@
 | Yooyeon's main humor register | Deadpan — dry jokes that sound like verdicts. Gives Alex camouflage in group banter (his flatness reads as her humor); fails wherever warmth is expected, and over time because his flatness has no joke inside. | 2026-12-09 |
 | Soomin — does she notice walls? | No. Quiet moments and personal walls barely register; she asks ("am I too much?") and goes by the answer instead. Kept simple. | 2026-12-10 |
 | Yooyeon's patience with Soomin | Genuine, not effort: Yooyeon finds her adorable, motherly fondness, much more patience with her than with most. | 2026-12-10 |
+| Nakyoung — guarded or open? | Shyer with people she doesn't know, but not hiding — takes a while, then opens up. The group is long past that point. | 2026-12-12 |
+| Nakyoung's drive | BIBI (older sister, solo singer) is her role model; Nakyoung shines in her own way — dance. One of the best dancers; adapts choreography to headcount and who knows the dance. Lets her rearrange the dance around Alex. | 2026-12-12 |
