@@ -43,7 +43,11 @@ Nakyoung being a friend of Yooyeon's matters for Arc 3: she will have a real ref
 
 **What this costs her at the reveal.** Her enemy position is rooted in learning the security she felt was built around someone who wasn't there. The practice sessions make that specific: she spent hours teaching a stranger to move like her friend, and never asked, because not asking was how she loved Yooyeon. Her own discretion was what let him hide. That is part of what she has to look back on.
 
-> Tier note: Nakyoung is a scene-presence character in `planning/subplots.md`. Recurring practice sessions fit that tier as texture; giving them a full arc would mean a tier change, which needs a decision.
+> Tier note: **Arc-level as of 2026-12-12** (moved up from scene-presence by the user's decision). The arc itself is not defined yet — see `planning/subplots.md`, subplot 7.
+
+**Arc seeds (2026-12-12, not decided):**
+- Her arc will involve her feelings about Yooyeon — what Yooyeon is to her. The nature of those feelings is not settled.
+- A possible "reverse Seoyeon": both start from feelings about Yooyeon; Seoyeon cannot accept Alex, Nakyoung may end up accepting him. If so, it should stay consistent with what `characters/alex.md` already describes — a partial restoration, not a full return to how things were.
 
 ---
 

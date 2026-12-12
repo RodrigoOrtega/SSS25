@@ -26,8 +26,8 @@ Alex trying to understand what happened — to him, to Yooyeon, to the question 
 
 | Tier | Count | Treatment |
 |------|-------|-----------|
-| Arc-level characters (full subplot arcs) | 4–5 | Kotone, Mayu, Seoyeon — 1–2 others TBD |
-| Scene-presence characters (recurring texture, no full arc) | 8–10 | Nakyoung, Yeonji, Hayeon, Jiwoo, Hyerin, others |
+| Arc-level characters (full subplot arcs) | 4–5 | Kotone, Mayu, Seoyeon, Nakyoung (moved up 2026-12-12; arc not yet defined) — 0–1 others TBD |
+| Scene-presence characters (recurring texture, no full arc) | 8–10 | Yeonji, Hayeon, Jiwoo, Hyerin, others |
 | Background members (group scenes only) | Remaining | Present, named, not developed individually |
 
 Before writing any scene that gives a minor character emotional weight, check their tier. Tier reassignment requires explicit decision.
@@ -142,6 +142,17 @@ This subplot is told from Alex's POV through deep observation. He is reading a p
 **What to show:** How Seoyeon tests the situation. What she watches for. The conversations that almost surface the truth before the reveal does. What she's carrying that Alex can see but can't name.
 
 **Structural function:** Relational subplot; builds toward the confrontation scene with full emotional weight; establishes what Seoyeon is carrying so that Alex's flat delivery of the truth in the confrontation lands with the damage it should.
+
+---
+
+### 7. Nakyoung (arc-level — undefined)
+**Type:** Relational
+**Arc span:** Arc 3 through Arc 5 (provisional)
+**Status:** Tier decided 2026-12-12; the arc itself is **not yet defined**. What exists so far is seeds, not structure:
+- **Her feelings about Yooyeon** — what Yooyeon is to her (the beauty she sees, the security, the shoulder) will be at the center of the arc. The nature of those feelings is not decided.
+- **A possible "reverse Seoyeon"** — Seoyeon's feelings for Yooyeon make her unable to accept Alex; Nakyoung, starting from feelings about Yooyeon too, may end up accepting him. Same root, opposite outcome. Not decided.
+- **Already established around it:** she is the first member whose warmth reaches Alex (pre-reveal, sibling-like register — `characters/alex.md`); she teaches him the Visionary Vision choreography and can rearrange the dance around him; she lands in the enemy faction at the reveal; her own ground is dance, shining in her own way next to her sister BIBI.
+- **Open:** the shape of the arc; what moves her out of the enemy position; how far she comes back; whether it happens before or after Alex activates the mechanism. See `planning/open-questions.md`, Nakyoung.
 
 ---
 

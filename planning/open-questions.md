@@ -183,6 +183,8 @@
 - Does the Nakyoung-Yooyeon friendship survive the reveal? The security she felt was real, but built around someone who wasn't there.
 - Which faction does she land in? **Resolved: enemy faction.** Her INFP values around authentic connection make the reveal a specific violation — she doesn't lose Yooyeon in the abstract, she loses the specific relationship she thought she had.
 - **Arc 5 trajectory — unresolved:** She is the first member whose warmth finds the part of Alex he is hiding from himself (pre-reveal). Her enemy position means the first genuine connection he allowed himself is structurally unavailable after the reveal. Does she move out of the enemy position in Arc 5? If so, what triggers the shift — and does she reach a partial restoration (half or three-quarters of pre-reveal) before Alex is gone? The partial restoration would address, incompletely, the sibling wound his actual siblings created. It does not have to close fully. Whether she arrives before or after he activates the mechanism is load-bearing for the ending's emotional weight.
+- **Arc-level now, arc undefined (2026-12-12):** What is the shape of her arc? Seeds only: her feelings about Yooyeon at the center; possibly a "reverse Seoyeon" in which she ends up accepting Alex.
+- What exactly are her feelings about Yooyeon — deep friendship, admiration, or something closer to what Seoyeon feels? The "reverse Seoyeon" mirror is sharper the closer they are, but nothing is decided.
 
 ### Hyerin
 - What gives the Soomin connection its depth if it isn't romantic?
@@ -286,3 +288,4 @@
 | Yooyeon's patience with Soomin | Genuine, not effort: Yooyeon finds her adorable, motherly fondness, much more patience with her than with most. | 2026-12-10 |
 | Nakyoung — guarded or open? | Shyer with people she doesn't know, but not hiding — takes a while, then opens up. The group is long past that point. | 2026-12-12 |
 | Nakyoung's drive | BIBI (older sister, solo singer) is her role model; Nakyoung shines in her own way — dance. One of the best dancers; adapts choreography to headcount and who knows the dance. Lets her rearrange the dance around Alex. | 2026-12-12 |
+| Nakyoung's tier | Moved from scene-presence to arc-level. Arc not yet defined; seeds recorded in `planning/subplots.md` (subplot 7). Arc-level slots: Kotone, Mayu, Seoyeon, Nakyoung — 0–1 left. | 2026-12-12 |
