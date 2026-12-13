@@ -43,6 +43,7 @@
 
 - **Kaede (S9 — J-Line):** Both Japanese members. Both introverted within the Foreign Line grouping, which is otherwise more extroverted. The shared introversion within a louder cluster creates a quiet bond.
 
+- **Shion (S20 — Muhaez, closest pairing):** *(Synced 2026-12-13 from `s20-shion.md` and `worldbuilding/hauses.md`, which both name this Lynn's closest pairing; it was missing here.)* They first self-named the pairing "06Motherz" for their shared caretaker disposition, then renamed it Muhaez — from the Korean for "harmless" — for their shared wish not to hurt anyone. Both joined tripleS at the same time in the NXT sub-unit (with Joobin and Hayeon; Shion was its leader). See `s20-shion.md`.
 - **Shion (S20) and Sullin (S22) — 06z:** All three are born in 2006, making them the youngest birth year cohort in the group — younger than Jiyeon (S24, born 2004) despite lower S-numbers. The S-number reflects reveal order, not age. Within 06z: Shion is oldest, then Lynn, then Sullin.
 
 - **Jiyeon (S24 — Moon unit, friends):** Both in Moon orbital unit — proximity built the friendship. Jiyeon is two years older than Lynn by birth year. The closeness is real; its specific texture is TBD.
@@ -96,8 +97,8 @@
 
 - Jiyeon friendship texture — what does this look like in practice beyond Moon unit proximity?
 - The anime interest has not yet been integrated into a specific story moment. Worth considering when a scene with Lynn gives space for it — an unexpected reference Alex doesn't catch, something that reveals the interior behind the exterior.
-- Faction: provisionally undecided. Revisit when VV rehearsal context is established and when Nakyoung's faction is confirmed (Lynn's closest non-J-Line relationship).
-- The Nakyoung file currently has Lynn listed as TBD — update that file when Nakyoung's profile is developed.
+- ~~Faction: provisionally undecided.~~ Resolved: Middle B (see Faction section; `worldbuilding/hauses.md`). Nakyoung's faction is confirmed as enemy — so Lynn's 77z friend is on the other side of the divide.
+- ~~The Nakyoung file has Lynn listed as TBD~~ Done: `s07-nakyoung.md` has a Lynn entry.
 
 ---
 

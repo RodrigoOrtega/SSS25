@@ -63,7 +63,7 @@ Everyone in the group knows there is a set of members who are really strong danc
 - **Nakyoung** — the all-rounder ("one for all"). Also the one who often arranges or changes choreography depending on how many members are present and whether they know the dance.
 - **Kaede** and **Kotone** — especially good at boy-group-style dances.
 - **Jiyeon** — ballet-trained; she knows how to do the soft moves certain songs need.
-- Others (e.g. Yubin) hold their own; the list is not exhaustive.
+- Others hold their own — e.g. Yubin, and Lynn, whom the company pre-selected for Visionary Vision for her dance skill (see `characters/members/s17-lynn.md`). The list is not exhaustive.
 
 Within a unit, the distribution happens naturally, by strengths, not by status. For Alex this matters in two ways: he walks into a dance room where several people read bodies expertly, each through a different lens; and Yooyeon had her own place in this distribution, which he doesn't know (open — see `characters/members/s05-yooyeon.md`).
 
