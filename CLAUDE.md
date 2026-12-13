@@ -130,6 +130,7 @@ Each character file contains:
 - If a character learns something, note it. If a relationship changes, note it. If they make a decision, note it.
 - When in doubt about what a character knows or feels, check their log before writing
 - Before giving a minor member emotional weight in a scene, check their tier in `planning/subplots.md`; changing a member's tier needs an explicit decision from the user
+- **After writing any scene where a member notices, says, or passes on something about "Yooyeon" being off:** update the Noticing Map in `planning/subplots.md` (under The Identity Leak). It is a living document and must track story events.
 - **Before writing any scene that includes dialogue addressed to Yooyeon/Alex:** check `planning/naming-conventions.md` for the correct form each member uses. Forms vary by member and register; using the wrong one in dialogue is a continuity error.
 
 ---

@@ -180,6 +180,10 @@
 - ~~Did Yooyeon lean into the maternal dynamic or resist it?~~ Leaned in (see Resolved, 2026-12-13). Still open: day-to-day texture.
 - ~~How persistent is she?~~ Very — outlasts through patience (2026-12-13).
 
+### The Noticing Map — loose threads (2026-12-13)
+Four members hold a clue that mood can't explain (see `planning/subplots.md`, Noticing Map): Joobin (accent), Kaede and Jiyeon (body/choreography), Sohyun (the frustration). Each either stays private — and after the reveal she realizes she saw it and said nothing — or reaches Kotone and becomes part of the discovery. Undecided.
+- Claude's lean: one reaches Kotone (Joobin's accent fits Kotone's need to rule out ordinary explanations); the other three stay private. Alternative: Kotone's discovery stays entirely her own, and all four stay private.
+
 ### Ensemble tiers
 - How many arc-level characters will the story have? Not decided (the earlier "4–5" in `planning/subplots.md` was an estimate). Xinyu was considered on 2026-12-13 and **not** made arc-level; her role as one of the first to crack out of the enemy faction stands regardless.
 

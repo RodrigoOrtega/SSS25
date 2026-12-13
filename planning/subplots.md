@@ -76,6 +76,51 @@ The leak is gradual by design. It cannot be a noticeable performance failure in 
 
 **Structural function:** Practical pressure / narrative subplot; creates sustained low-grade dramatic irony across Arcs 2–4; feeds directly into Kotone's discovery.
 
+#### The Noticing Map (living document — baseline 2026-12-13)
+
+**Purpose.** Almost every member now has her own way of sensing that "Yooyeon" is wrong. This map keeps them coherent: what each one notices, and *why she stops short of the truth*. Without it, Arc 3 risks becoming "everyone suspects Yooyeon," and Kotone's discovery stops being hers alone. It is a checking tool, compiled from the member files — the files remain the source of detail.
+
+**Keep it current.** This is a baseline from planning, not a fixed plan. Update it whenever a written scene changes what a member has noticed, said, or passed on (and log the change in her Event Log).
+
+**Reaches the truth**
+| Member | What she notices | Why she gets there |
+|---|---|---|
+| Kotone | Everything slightly off, against the most precise read of Yooyeon; "Yooyeon" stopped practicing with her | Imagination proposes the impossible explanation; observation tests it. Trigger still open — it must rule out the ordinary explanations. |
+
+**Holds a clue that can't be explained away (loose threads)**
+| Member | Clue | Why she stops short (current) |
+|---|---|---|
+| Joobin | His American accent in English | Files, doesn't act (quiet processor). Open: does it reach Kotone? |
+| Kaede | Yooyeon's body moving wrong; choreography rearranged around her | No rivalry to make her question it; files it. Open: does she ask Nakyoung? |
+| Jiyeon | Same, through ballet eyes | Busy with two units; no close baseline for Yooyeon. |
+| Sohyun | His frustration in the one production session — her own private self-doubt | Reads it as "something is wrong with her"; keeps it, as she keeps her own. |
+
+**Notices an absence and reads it as an emotional problem**
+| Member | What's missing | How she explains it |
+|---|---|---|
+| Mayu | Yooyeon won't let herself be cared for | Something is weighing on her; keeps coming back, patiently. |
+| Seoyeon | More deflection | Yooyeon avoiding the talk again — reads it as rejection. (The only misreading that actively wounds.) |
+| Nakyoung | Teaches him the choreography, never asks why | Not asking is how she loves Yooyeon. |
+| Chaeyeon | The anchor standing at the edge of the room | Doesn't pull in people who don't look like they want it. |
+| Soomin | No fond hand over her mouth; different answer to "am I too much?" | Tries harder, more of herself. |
+| Hyerin | No Auguste for the Whiteface; the dance gap | Raises it once, doesn't press. |
+| Yubin | The deadpan comebacks stop | Not looking; slow accumulation. |
+| Hayeon | The flinch; the kiss gone wrong | Apologizes; believes it resolved. |
+| Nien | The ease of their shared history gone | Feels it, can't name it. |
+
+**Notices a surface change and explains it away**
+| Member | What changed | Explanation |
+|---|---|---|
+| Yeonji | Small concrete details, said aloud to the room | Harmless, or none; moves on. She *spreads* clues — the one most likely to connect two private observations by accident. |
+| Several | "Yooyeon's English got better" | Practice, a tutor, dramas. |
+
+**Barely notices — no close baseline**
+Lynn (thin relationship; she is getting to know Alex fresh), Shion (light warmth), SeoAh (sees warmth turned careful, but they weren't close), Sullin (new; brevity is normal to her), Chaewon (expects nobody to make sense), Dahyun (at ease near Yooyeon without looking closely), Jiwoo (holds observations — the deliberate haus choice), Xinyu (warm, not deep).
+
+**At the reveal (current reading):** roughly eight walk in already uneasy — Kotone, Mayu, Seoyeon, Joobin, Kaede, Sohyun, Hyerin, Jiwoo; the rest are blindsided.
+
+**Open decisions:** see `planning/open-questions.md`, "The Noticing Map — loose threads."
+
 ---
 
 ### 3. The Dream Thread (Third Mechanism)
