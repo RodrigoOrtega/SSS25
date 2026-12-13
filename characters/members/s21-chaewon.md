@@ -64,8 +64,6 @@
 
 ---
 
-## TO CONTINUE
-
 ## Faction (Post-Reveal)
 
 **Middle A.** Her INTP processing holds contradictions without resolving them — she will not rush to a verdict. Her Sun orbital unit connection to Alex (as Yooyeon) was thin; the grief is not as sharp as it is for older members who built something real with Yooyeon. She sits in the middle and watches. Her alien operating logic means she does not feel strong social pressure to match the positions of people around her, which makes her middle placement stable rather than anxious.
