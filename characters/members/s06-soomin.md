@@ -24,6 +24,10 @@
 
   **Yooyeon's side (decided 2026-12-10):** The patience is genuine, not effort. Yooyeon finds Soomin adorable — something like a mother with a daughter — and has much more patience with her than with most people. Soomin's full-volume energy doesn't drain her the way it would from someone else; it charms her. So the group's "daughter" fiction (below) is not only fanservice on Yooyeon's end: the fondness underneath it is real.
 
+  **Fond, but she finds her noisy (decided 2026-12-12).** The patience has limits, the way a mother adores a loud kid and still sometimes wants quiet. When Soomin and Yeonji have both been talking for a long time, Yooyeon may walk over to Soomin and playfully put a hand over her mouth — a shut-up that is pure affection. She doesn't do it to Yeonji, whom she simply lets run. Yeonji gets more room; Soomin gets more affection — and the hand over the mouth is itself one of the ways the affection shows. Soomin, who checks "am I too much?", gets her answer from Yooyeon physically and fondly rather than in words.
+
+  *For Alex:* this is a gesture he will never think to make — it requires both the fondness and the ease to touch someone uninvited. Its absence is another quiet change: Soomin talks on, and no hand ever comes.
+
 ### Relationships
 
 - **Yooyeon and Seoyeon ("daughter" dynamic):** In the group's fanservice vocabulary, Soomin is positioned as the "daughter" of the Yooyeon-Seoyeon pair — a playful fiction built on the visible dynamic between all three. She participates in it willingly and with genuine affection. What she doesn't know is the history underneath the pair she's been assigned to: the confession, the fight, the calcified drift. The performance she plays into has a real shape she has never seen. Alex will inherit Yooyeon's half of this dynamic without knowing what Seoyeon brings to it.

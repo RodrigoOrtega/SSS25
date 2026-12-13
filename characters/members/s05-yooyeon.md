@@ -35,7 +35,7 @@
 - **Jiwoo:** Friends, EVOLution and Spring haus. A more serious register than Jiwoo's playful friendships — Jiwoo doesn't tease Yooyeon; there is quiet respect in it, without being formal. See `s03-jiwoo.md`. (Decided 2026-12-06.)
 - **Kotone:** Friends. TBD — establish depth and texture when Kotone's profile is developed.
 - **Nakyoung:** Close friends. Nakyoung is where Yooyeon rests (see Emotional anchor above), and Yooyeon is gentlest with her in return — Nakyoung needs her to be soft and to take care of her feelings. Full texture in `s07-nakyoung.md`.
-- **Soomin:** Yooyeon genuinely finds her adorable — something like a mother with a daughter — and has much more patience with her than with most people. Not effort; real fondness. Soomin admires her for that patience. See `s06-soomin.md`. (Decided 2026-12-10.)
+- **Soomin:** Yooyeon genuinely finds her adorable — something like a mother with a daughter — and has much more patience with her than with most people. Not effort; real fondness. Soomin admires her for that patience. Fond, but she does find her noisy at times: when Soomin and Yeonji have talked a long time, Yooyeon may playfully put a hand over Soomin's mouth — something she doesn't do to Yeonji. (2026-12-12.) See `s06-soomin.md`. (Decided 2026-12-10.)
 
 ---
 

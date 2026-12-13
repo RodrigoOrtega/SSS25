@@ -301,3 +301,4 @@
 | Subplot 4 — Yeonji or Jiyeon? | Stays with Yeonji: real closeness (not the closest), and her warmth toward Yooyeon is the most visible — the subplot is about warmth reaching the wrong recipient. | 2026-12-12 |
 | Yeonji — does she notice details? | Yes: catches concrete small details and says them out loud, bluntly (like Soomin in this), while still misreading their meaning. | 2026-12-12 |
 | How Yooyeon listened to Yeonji | Let her talk until Yeonji asked for input; more leeway than most. | 2026-12-12 |
+| Yooyeon's patience — Soomin vs Yeonji | Fond of Soomin but finds her noisy at times: after long talking, may playfully put a hand over Soomin's mouth. Doesn't do it to Yeonji, whom she lets run. Yeonji gets more room, Soomin more affection. Refines the 2026-12-10 Soomin decision. | 2026-12-12 |
