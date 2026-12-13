@@ -28,7 +28,7 @@
 
 - **Joobin:** The shared English communication channel makes their friendship natural — Joobin is the best English speaker in the group, and for Sullin, that ease of expression matters. Whether the friendship goes beyond that convenience into something with its own texture is TBD.
 - **Lynn:** Both Moon orbital unit members. Lynn's giving quality suits someone navigating an unfamiliar language environment; their introverted alignment makes the ease between them real rather than performed.
-- **Shion:** Also Moon orbital unit. Two lower-energy presences in proximity — whether the ease between them is simple or has its own specific texture is TBD.
+- **Shion:** Also Moon orbital unit, and 06z (with Lynn). Two lower-energy presences in proximity — whether the ease between them is simple or has its own specific texture is TBD. *(2026-12-13: in the AU they share Winter haus pre-reveal; Sullin is possibly in Shion's close circle.)*
 - **Kaede:** Fellow introvert in the Foreign Line. Kaede's quiet, non-pressuring presence and her own experience of navigating a foreign language context make her a natural pairing.
 - **Hayeon:** A seed established in Badge War Season 2 — Sullin's puzzle-solving ability during the Resort Password game impressed Hayeon specifically. Not a deep friendship established, but a moment of recognition between them. Worth deciding if this develops.
 - **Chaewon:** In Glow together, close in age. A documented two-minute communication attempt between them became a group comedic moment — the language barrier, the effort, both of them visible in it. There's warmth in that, not frustration.
