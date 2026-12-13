@@ -105,13 +105,15 @@ The reader, knowing Yooyeon's backstory — the university pressure, the exhaust
 ### 4. Kotone-Yeonji
 **Type:** Relational
 **Arc span:** Arc 3–4 (core), resolves before or during the group meeting
-**Summary:** Kotone knows the truth. She watches Yeonji — her closest person in the group, someone with a warm and real relationship with Yooyeon — extend genuine warmth to Alex-as-Yooyeon. The warmth Yeonji offers is the same patient generosity she once gave the real Yooyeon. Kotone is managing a secret that directly concerns someone she loves, while watching that person's warmth land on the wrong recipient.
+**Summary:** Kotone knows the truth. She watches Yeonji — someone she is close to *(corrected 2026-12-12: not her closest; Kotone's closest is Jiyeon, and Yeonji's are Soomin and/or Joobin — see open question below)*, someone with a warm and real relationship with Yooyeon — extend genuine warmth to Alex-as-Yooyeon. The warmth Yeonji offers is the same patient generosity she once gave the real Yooyeon. Kotone is managing a secret that directly concerns someone she loves, while watching that person's warmth land on the wrong recipient.
 
 The subplot hinges on one decision Kotone carries across this period: does she protect the secret even at the cost of watching it happen — possibly because the closeness to Yeonji makes her more protective, not wanting to hurt her — or does something push her toward eventually telling Yeonji the truth before the group meeting?
 
 The stakes of each option: if Yeonji finds out at the group meeting with everyone else, she has been unknowingly lied to by her closest person through the entire preceding period. If Kotone tells her before, Yeonji becomes complicit in the secret and carries it into the meeting already knowing. Neither outcome is clean.
 
 **Open:** Which path does Kotone take? What, if anything, makes the decision for her?
+
+**Open (2026-12-12):** The subplot was built on Yeonji being Kotone's closest person. She isn't. Does the subplot still carry its weight with a real-but-lesser closeness — or should it be re-centered on Jiyeon (Kotone's actual closest; her relationship with Yooyeon is still TBD)? Not changed until decided.
 
 **Structural function:** Relational subplot; deepens Kotone's guilt arc; raises the real cost of secret-keeping beyond just Alex's survival.
 

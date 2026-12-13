@@ -34,7 +34,7 @@
 
 - **Soomin (S6 — domestic, cooking):** They lived in the same room (Bingsu room) and learned baking together from scratch. Joobin had no cooking experience; the skill was built in that domestic context alongside Soomin. A quiet, low-key bond — not built through performance or scheduled content but through shared daily life.
 
-- **Yeonji (S12 — school grade):** Despite Yeonji being born a year earlier (2008), Joobin started school early and they share the same school grade. Both were high school freshmen in 2024. This creates a concrete shared daily context outside of group schedules. They are both in the No Same Age Line.
+- **Yeonji (S12 — school grade; possibly Yeonji's closest, 2026-12-12):** Despite Yeonji being born a year earlier (2008), Joobin started school early and they share the same school grade. Both were high school freshmen in 2024. This creates a concrete shared daily context outside of group schedules. They are both in the No Same Age Line.
 
 - **Jiwoo (S3 — English):** Beyond the Familyz dynamic, they have a specific code-switching register — Jiwoo has some English and Joobin is fluent, so their interactions in content include Korean-English back-and-forth that is documented as a recognizable dynamic.
 

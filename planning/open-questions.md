@@ -173,7 +173,7 @@
 - What faction do they lead or anchor among the allies?
 
 ### Kotone (post-discovery complication)
-- Kotone is the first to discover Alex and agrees to keep the secret. Yeonji is Kotone's closest member in the group. Yeonji also has a warm, real relationship with Yooyeon. Kotone will be managing a secret that directly concerns someone she is closest to — while watching Yeonji give Alex's version of Yooyeon the same patient generosity she once gave the real one. Does Kotone find this unbearable? Does it accelerate her push toward telling Seoyeon, or does the closeness to Yeonji actually make her more protective of the secret (she doesn't want to hurt her)?
+- Kotone is the first to discover Alex and agrees to keep the secret. Yeonji is Kotone's closest member in the group. *(Corrected 2026-12-12: Kotone's closest is Jiyeon; Yeonji is close but not the closest. Whether subplot 4 stays with Yeonji or moves to Jiyeon is open.)* Yeonji also has a warm, real relationship with Yooyeon. Kotone will be managing a secret that directly concerns someone she is closest to — while watching Yeonji give Alex's version of Yooyeon the same patient generosity she once gave the real one. Does Kotone find this unbearable? Does it accelerate her push toward telling Seoyeon, or does the closeness to Yeonji actually make her more protective of the secret (she doesn't want to hurt her)?
 
 ### Mayu
 - What is the specific texture of her relationship with Yooyeon pre-swap? Did Yooyeon lean into the maternal dynamic or resist it?
@@ -295,3 +295,6 @@
 | Hierarchy among the dancers | None — everyone knows who the strong dancers are, no ranking or competition. Parts distributed by strengths: Nakyoung all-rounder (and arranger), Kaede and Kotone boy-group-style, Jiyeon soft/ballet moves. Recorded in `worldbuilding/triples-world.md`. | 2026-12-12 |
 | Dahyun — alone or in company? | Prefers company and hates doing things alone; solo walks with music are a comfortable exception, not a contradiction. | 2026-12-12 |
 | Vocal tiers | Dahyun is the recognized best (fans and group). Tier just below: Jiwoo, Shion, Kaede, Mayu, SeoAh. Rest of group: different tones and ranges. Recognition, not rivalry. Recorded in `worldbuilding/triples-world.md`. Chaeyeon sits with the rest of the group, valued for her own tone; her bridge parts are part-fitting, not rank. | 2026-12-12 |
+| How does Kotone reach "you're not Yooyeon"? | Observation plus imagination: her mimic attention collects the data, and she tries to join it with whatever explanations she can conceive until only the strange one fits. The trigger itself stays open — it must rule out the alternatives. | 2026-12-12 |
+| Closest people — Kotone and Yeonji | Kotone's closest is Jiyeon. Yeonji's closest are Soomin and/or Joobin (nearer in age). Kotone–Yeonji is real closeness, not the strongest. | 2026-12-12 |
+| Kotone's fanservice evasion | Not principled: she doesn't like having to give much, so she plays a joking "no, get away" attitude that stays endearing. Gives some now and then; enjoys attention on her own terms (being cheered up after crying, or when she wants it). | 2026-12-12 |
