@@ -77,7 +77,7 @@
 ## Current State
 
 - **Arc position:** Pre-story
-- **Group context (Day 0):** S18; participated in ASSEMBLE24 (May 2024), promotions recently wrapped. Zenith orbital unit member (with Jiwoo, Soomin, Yubin, Yeonji, Hayeon). Lives in the BingSooOnDa room with Sullin.
+- **Group context (Day 0):** S18; participated in ASSEMBLE24 (May 2024), promotions recently wrapped. Zenith orbital unit member (with Jiwoo, Soomin, Yubin, Yeonji, Hayeon). Lives in **Winter haus** (Floor 3) with Hayeon, Shion, Sullin, SeoAh, Jiyeon (per `worldbuilding/hauses.md`); shares a room with Sullin ("BingSooOnDa room" is the real-world name).
 - **Emotional state:** —
 - **Relationship to Alex at this point:** —
 - **What she knows:** —
@@ -87,7 +87,7 @@
 ## TO CONTINUE
 
 - The English thread needs a specific scene moment developed. When does Alex first let his guard down enough in English that the fluency registers as different? What does Joobin do with it?
-- Faction placement is provisionally undecided middle — confirm when Zenith members' placements are finalized.
+- ~~Faction placement is provisionally undecided middle~~ Resolved: Middle B (see Faction section; `worldbuilding/hauses.md`).
 - The JooManSa observer quality and what she has noticed about Alex-as-Yooyeon needs to be tracked once Arc 3 begins. She is one of the members with the most capacity to see through the performance — but she processes quietly rather than acting immediately.
 - Specific Joobin–SeoAh texture within the No Same Age Line is not established. Flag for development when SeoAh's relationships are expanded.
 
