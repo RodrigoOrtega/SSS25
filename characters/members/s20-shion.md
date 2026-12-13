@@ -31,7 +31,7 @@
 
 - **Singing:** One of the best vocalists in the group, sitting just below Dahyun and Kaede in overall ability. *(Clarified 2026-12-12: Shion is in the tier just below Dahyun, alongside Jiwoo, Kaede, Mayu and SeoAh — see `worldbuilding/triples-world.md`, "The Vocalists".)* The voice that reads as quiet in conversation carries clarity and control in a recording or live performance.
 
-- **Background:** P NATION trainee before joining MODHAUS. Passed the audition for *My Teenage Girl* (Mnet survival show) but withdrew before filming. Attended GB Academy from May 2020 to September 2023.
+- **Background:** Passed the audition for *My Teenage Girl* (Mnet survival show) but withdrew before filming. (Earlier-agency and academy training details removed 2026-12-13 — they don't matter for the story.)
 
 ---
 
@@ -57,7 +57,7 @@
 
 - **Moon orbital unit:** Kaede, Sohyun, Lynn, Shion, Sullin, Jiyeon.
 - **NXT:** Four-member sub-unit with Lynn, Joobin, and Hayeon — all joined at the same time. Shion was NXT's sub-unit leader. Leadership held quietly.
-- **MOD Forest HAUS:** Shion lives here alongside Kotone, SeoAh, Hayeon, Lynn, and Nakyoung. This is the confirmed real-world living arrangement; AU haus naming and floor assignment are still TBD.
+- **MOD Forest HAUS (real world):** In real life Shion lived with Kotone, SeoAh, Hayeon, Lynn and Nakyoung. **In this AU** she lives in **Winter haus** (Floor 3) with Joobin, Hayeon, Sullin, SeoAh and Jiyeon (`worldbuilding/hauses.md`). Of her real-world housemates, only Hayeon and SeoAh share her AU haus; Kotone and Nakyoung are in Spring, Lynn in Autumn. *(Noted 2026-12-13.)*
 
 ---
 
@@ -90,7 +90,7 @@
 ## Current State
 
 - **Arc position:** Pre-story
-- **Group context (Day 0):** S20; participated in ASSEMBLE24 (May 2024), promotions recently wrapped. Moon orbital unit member (with Kaede, Sohyun, Lynn, Sullin, Jiyeon).
+- **Group context (Day 0):** S20; participated in ASSEMBLE24 (May 2024), promotions recently wrapped. Moon orbital unit member (with Kaede, Sohyun, Lynn, Sullin, Jiyeon). Lives in **Winter haus** (Floor 3) with Joobin, Hayeon, Sullin, SeoAh, Jiyeon.
 - **Emotional state:** —
 - **Relationship to Alex at this point:** —
 - **What she knows:** —
