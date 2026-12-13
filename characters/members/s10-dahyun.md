@@ -88,8 +88,6 @@ The contrast between her voice and her personality is not just characterization 
 
 ---
 
-## TO CONTINUE
-
 ## Faction (Post-Reveal)
 
 **Ally haus — arrives last among the five.** Her ISFP processing is internal and private; she doesn't commit in the meeting room. But her altruism is constitutive, not a learned habit — once she has processed enough to form a position, the question she naturally arrives at is "what does this person in front of me actually need?" She commits fifth, after private consideration. When she does, it is settled and not provisional.
