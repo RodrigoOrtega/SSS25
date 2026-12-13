@@ -307,3 +307,4 @@
 | Yooyeon's prior failed attempt | True: like Nien, she came to tripleS after an earlier attempt to get into a group didn't go well. Secondary in the Nien–Yooyeon relationship, but real. Details open. | 2026-12-12 |
 | Sohyun's lighter side | A dry, mischievous dork under the cool surface, let out very infrequently — mostly with people she feels understand her (Xinyu, Yooyeon). | 2026-12-13 |
 | Alex and art | He feels not good enough for creative work, music and lyrics included; forced to create, it comes out as frustration when the result isn't good enough. | 2026-12-13 |
+| Sohyun's production sessions after the swap | They stop on their own (Alex won't ask). One unavoidable session shows his frustration at not being good enough; Sohyun recognizes it as her own private self-doubt and keeps it to herself. Quality of his ideas stays unclear. Seed for her reckoning, never a bonding scene. Open: what forces that session, and when. | 2026-12-13 |
