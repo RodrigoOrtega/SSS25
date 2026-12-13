@@ -305,3 +305,5 @@
 | Yooyeon's patience — Soomin vs Yeonji | Fond of Soomin but finds her noisy at times: after long talking, may playfully put a hand over Soomin's mouth. Doesn't do it to Yeonji, whom she lets run. Yeonji gets more room, Soomin more affection. Refines the 2026-12-10 Soomin decision. | 2026-12-12 |
 | Is Nien's brightness hiding a cost? | No — she is impulsively, genuinely happy and tries to make everyone happy. Origin unknown and not needed. Her one sadness: thinking about the day the group disbands. | 2026-12-12 |
 | Yooyeon's prior failed attempt | True: like Nien, she came to tripleS after an earlier attempt to get into a group didn't go well. Secondary in the Nien–Yooyeon relationship, but real. Details open. | 2026-12-12 |
+| Sohyun's lighter side | A dry, mischievous dork under the cool surface, let out very infrequently — mostly with people she feels understand her (Xinyu, Yooyeon). | 2026-12-13 |
+| Alex and art | He feels not good enough for creative work, music and lyrics included; forced to create, it comes out as frustration when the result isn't good enough. | 2026-12-13 |

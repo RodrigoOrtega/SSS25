@@ -37,6 +37,8 @@
 ### Core Psychology
 
 - **The gap:** What the group sees is someone competent, self-contained, watchful. The private layer carries self-doubt — about her work, about how she looks, about where things are going. The INTJ surface does not advertise this gap. She is not performing confidence she doesn't have; she is simply not broadcasting the uncertainty. Both things are true at once.
+- **The dork underneath (decided 2026-12-13):** Under the cool composure there is a dry, mischievous dork — she answers trivial questions with complete seriousness, plays a bit absolutely straight. She lets it out very infrequently, and mostly with people she feels understand her: Xinyu and Yooyeon above all. With Yooyeon it becomes a register of its own — Yooyeon's deadpan verdicts against Sohyun's dead-serious answers to silly questions, both playing it straight at each other. (Cross-checked against the SSSidekick fan profile, "Independent thinker.")
+  - *For Alex:* another register he can't fill. He can copy the flat delivery but not the play — and because Sohyun only lets this side out with people she trusts to understand it, its absence will register as "Yooyeon stopped getting it."
 - **Insecurity and output:** Her private notes are partly a processing space for the doubt. The finished song — whatever survives the process — is the distilled version, presentable and public. What stays in the notes stays there. She does not share this layer with anyone.
 
 ### Relationships
