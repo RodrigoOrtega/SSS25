@@ -31,7 +31,7 @@
 
 ## Before tripleS
 
-- **An earlier attempt that didn't go well (established 2026-12-12):** Before tripleS, Yooyeon tried to get into a group through an earlier attempt — a contest or audition process — and it didn't work out. She shares this with Nien (Girls Planet 999), and the connection between them over it is real, though secondary in their relationship. Details — what the attempt was, how far she got, how she took it — are open. Alex could find traces of it in her things during Arc 2.
+- **An earlier attempt that didn't go well (established 2026-12-12):** Before tripleS, Yooyeon tried to get into a group through an earlier attempt — a contest or audition process — and it didn't work out. She shares this with Nien (Girls Planet 999), and the connection between them over it is real, though secondary in their relationship. Details — what the attempt was, how far she got, how she took it — are open. (Research lead, 2026-12-13: the real Yooyeon was reportedly a contestant on *My Teen Girl*; see `planning/research.md`. Not adopted yet.) Alex could find traces of it in her things during Arc 2.
 
 ---
 

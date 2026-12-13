@@ -46,7 +46,7 @@ What produces the flustered reaction is something specific: when actual physical
 
 ### Pre-tripleS (brief)
 
-Child actress from age four. Boni Hani MC for EBS for two-plus years, which gave her nationwide recognition and a level of professional ease in broadcasting settings that most idols her age do not have. Debuted with Busters at twelve. IZ*ONE — main dancer, lead vocalist, 2018 to 2021. After IZ*ONE's disbandment, competed on Street Woman Fighter, then released solo work before joining tripleS.
+Child actress from age four. Boni Hani MC for EBS for two-plus years, which gave her nationwide recognition and a level of professional ease in broadcasting settings that most idols her age do not have. Was a vocalist in CutieL, then debuted with Busters at twelve; left Busters in July 2020 to pursue other fields, and joined tripleS as S4 in June 2022. Born December 4, 2004 (04z, with Kotone and Jiyeon). *(Corrected 2026-12-13: this line previously said she was in IZ*ONE (2018–2021), competed on Street Woman Fighter and released solo work — that is Lee Chaeyeon, a different person. Sources: Wikipedia "Kim Chae-yeon (singer)", Generasia.)*
 
 She has talked about how early she debuted and what it cost her. The professional experience is real, and so is what came with it.
 

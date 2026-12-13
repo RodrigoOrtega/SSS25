@@ -198,6 +198,10 @@ Listed in unit groupings for reference. Full profiles in `characters/members/`.
 
 **For this story:** the user's framing (2026-12-12) is that BIBI is Nakyoung's role model, and Nakyoung tries to shine in the ways she does best — dance above all. See `characters/members/s07-nakyoung.md`.
 
+**Chaeyeon (S4)** (checked 2026-12-13): Kim Chaeyeon, born 4 December 2004 — child actress from 2008 (*Scandal Makers*), host of EBS *Talk! Boni Hani* (2019–2021), vocalist in CutieL and Busters (left Busters July 2020), joined tripleS June 2022. Not to be confused with Lee Chaeyeon (ex-IZ*ONE, Street Woman Fighter) — our file had mixed them up. Sources: Wikipedia "Kim Chae-yeon (singer)", Generasia.
+
+**Yooyeon (S5)** (noticed 2026-12-13): a Soompi headline from her tripleS announcement calls her a former *My Teen Girl* contestant. That would be a real-world match for the "earlier attempt to get into a group that didn't go well" decided on 2026-12-12 (see `characters/yooyeon.md`). Not adopted as the AU's detail yet. (Shion passed the same show's audition but withdrew before filming — see `s20-shion.md`.)
+
 ### Group Dynamics Notes
 - tripleS is a 24-member group under MODHAUS with a rotating sub-unit ("DIMENSION") system — fans (**WAV**, 웨이브) vote on unit formations and other decisions through Gravity on the Cosmo app
 - Members have distinct personalities and public personas

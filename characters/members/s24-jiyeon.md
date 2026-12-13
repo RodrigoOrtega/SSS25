@@ -35,6 +35,9 @@
 
 - **Everyday:** Her listed hobbies are diary writing, laying down, and cleaning. Diary writing is internal processing made external — consistent with someone who has a private register that the warm surface does not fully convey. Cleaning as a source of satisfaction is ISTJ order-orientation. "Laying down" is either deadpan self-inventory or genuinely her preferred low-stakes activity. She plays Minecraft. She is the only member of tripleS with a driver's license, which gives her a quiet structural role in the group's daily logistics.
 
+- **Leadership — she steers (decided 2026-12-13):** She has real leadership skills. She leads Glow (see `s22-sullin.md`), and her style is quiet steering rather than announcing: she thinks two moves ahead, keeps her tone measured when tensions rise, and moves a conversation where it needs to go without anyone quite noticing she did. The "Are you sure you won't regret it?" interview line is the same faculty at full strength. (Cross-checked against the SSSidekick fan profile, "Poised tactician.")
+- **Sharp, well-timed wit (decided 2026-12-13):** With people she's comfortable with, she lands sharp, wickedly timed remarks. Distinct from the group's other dry humorists — Yooyeon's deadpan verdicts, Sohyun's dead-serious dork, Sullin's few-words economy, Joobin's announcer dryness — Jiyeon's is the *sharp* one: a remark with a point to it, quietly aimed. It sits beside the flustered quality rather than against it: she melts when people are warm to her, and cuts when she's at ease.
+- **Competitive (decided 2026-12-13):** She is competitive, alongside Seoyeon, Yubin, Yooyeon and Kaede. Her version is the disciplined, tactical one — a ballet competitor's: years of being judged against an exact standard, prizes won young (K-PROBA Grand Prize at about fourteen), and the habit of planning the winning move rather than charging at it.
 - **Says what she observes:** When asked about her first impressions of the other Glow members, she said Chaewon "looked Japanese," SeoAh "looked really mature," and she thought Sullin was Korean. Candid, slightly incorrect (Chaewon is Korean), unedited. She reports what she actually perceived.
 
 ### Background
@@ -47,7 +50,7 @@ Born February 13, 2004 in Yongin, Gyeonggi-do. Her legal name is Ji Seoyeon (지
 - **Yubin (S8 — Kkaemulz):** Both are from Yongin, Gyeonggi-do. Both born in February (different years). The pairing name comes from Yubin repeatedly biting Jiyeon — Jiyeon named the pairing after it, which means she processed the dynamic with amused clarity and claimed it. She is not purely the receiver in this relationship. They share Visionary Vision and the February line with Yooyeon (all three born in February). From Jiwoo's perspective (per her profile), the Yubin–Jiyeon dynamic is one she tries not to react to. Jiyeon does not know this.
 - **Dahyun (S10), Joobin (S18), Hayeon (S19) — FLAT9:** All four trained at FLAT9 Dance & Vocal Academy before debut. The shared pre-group context is real. Its specific depth for each bilateral relationship is not documented, but they were not meeting for the first time at ASSEMBLE24.
 - **Lynn (S17):** Both in Moon orbital unit. Closeness built through proximity. No bilateral-texture documentation beyond unit co-membership — TBD whether the friendship has developed its own specific register.
-- **Relationship with Yooyeon (pre-swap):** TBD. They share the February Line (with Yubin — all three born in February), which creates a specific named context. *(Corrected 2026-12-13: this line said "No Same Age Line"; that group is Yooyeon, Yeonji, Joobin and SeoAh. Jiyeon has an age-mate — Kotone, 2004 — so she isn't in it.)* Their interaction in daily group life before Day 0 is not deeply established.
+- **Relationship with Yooyeon (pre-swap):** TBD. They share the February Line (with Yubin — all three born in February), which creates a specific named context. *(Corrected 2026-12-13: this line said "No Same Age Line"; that group is Yooyeon, Yeonji, Joobin and SeoAh. Jiyeon has age-mates — Kotone and Chaeyeon, both 2004 (the 04z line) — so she isn't in it.)* Their interaction in daily group life before Day 0 is not deeply established.
 
 ---
 
@@ -80,7 +83,7 @@ Born February 13, 2004 in Yongin, Gyeonggi-do. Her legal name is Ji Seoyeon (지
 ## Current State
 
 - **Arc position:** Pre-story
-- **Group context (Day 0):** S24; participated in ASSEMBLE24 (May 2024). Currently promoting with Glow (*Inner Dance*). Also selected for upcoming Visionary Vision (not yet announced). Moon orbital unit member. Lives in **Winter haus** (Floor 3) with Joobin, Hayeon, Shion, Sullin, SeoAh.
+- **Group context (Day 0):** S24; participated in ASSEMBLE24 (May 2024). Currently promoting with Glow (*Inner Dance*) as its leader. Also selected for upcoming Visionary Vision (not yet announced). Moon orbital unit member. Lives in **Winter haus** (Floor 3) with Joobin, Hayeon, Shion, Sullin, SeoAh.
 - **Emotional state:** —
 - **Relationship to Alex at this point:** —
 - **What she knows:** —
