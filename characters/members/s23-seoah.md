@@ -17,7 +17,7 @@
 ## Profile
 
 - **MBTI:** ESTP — Outward-facing, room-reading, action-oriented, pragmatic. She sees what's in front of her and responds to it. This profile does not produce someone who needs shelter — it produces someone who reads the room that the shelter comes from.
-- **Mature presentation:** She presents as older than her age — deliberately, actively. Being the youngest by nine years in a 24-member group creates a specific pressure: to not fall behind, to not be the gap that everyone has to step over. The maturity is real in some respects and cultivated in others. She knows which gap she occupies and has oriented herself toward closing it.
+- **Mature presentation:** She presents as older than her age — deliberately, actively. Being the youngest member — nine years younger than the oldest, Yooyeon — in a 24-member group creates a specific pressure: to not fall behind, to not be the gap that everyone has to step over. The maturity is real in some respects and cultivated in others. She knows which gap she occupies and has oriented herself toward closing it.
 - **External pressures:** Strong enough to handle fan-related issues. The age controversy at her debut — part of the fandom was openly opposed to MODHAUS debuting a 13-year-old — required her to earn her place in a space that partially rejected her. She did. This is part of what built the resilience. She is not fragile and does not perform fragility.
 - **The group's protectiveness:** She exists inside the group's protective instinct without depending on it and without resisting it. She accepts it gracefully. She doesn't need it for the things they imagine she needs it for — but she doesn't spend energy correcting the assumption either.
 - **Taekwondo:** Earned a 2nd-degree black belt in the youth system. Chose to forgo the 3rd-degree certification specifically to pursue idol activities — a deliberate trade-off made when she was already close to the next milestone. She committed years to the sport and stopped on purpose. Someone who makes clear choices and follows them.
@@ -75,7 +75,7 @@ Her ESTP pragmatism does not produce calcified positions. She looks at situation
 ## Current State
 
 - **Arc position:** Pre-story
-- **Group context (Day 0):** S23; participated in ASSEMBLE24 (May 2024). Currently promoting with Glow (*Inner Dance*, released June 21, 2024). Neptune orbital unit member (Seoyeon, Nakyoung, Dahyun, Kotone, Nien, SeoAh — not yet formed as of Day 0).
+- **Group context (Day 0):** S23; participated in ASSEMBLE24 (May 2024). Currently promoting with Glow (*Inner Dance*, released June 21, 2024). Neptune orbital unit member (Seoyeon, Nakyoung, Dahyun, Kotone, Nien, SeoAh — not yet formed as of Day 0). Lives in **Winter haus** (Floor 3) with Joobin, Hayeon, Shion, Sullin, Jiyeon.
 - **Emotional state:** —
 - **Relationship to Alex at this point:** —
 - **What she knows:** —
