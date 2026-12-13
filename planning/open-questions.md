@@ -299,3 +299,5 @@
 | Closest people — Kotone and Yeonji | Kotone's closest is Jiyeon. Yeonji's closest are Soomin and/or Joobin (nearer in age). Kotone–Yeonji is real closeness, not the strongest. | 2026-12-12 |
 | Kotone's fanservice evasion | Not principled: she doesn't like having to give much, so she plays a joking "no, get away" attitude that stays endearing. Gives some now and then; enjoys attention on her own terms (being cheered up after crying, or when she wants it). | 2026-12-12 |
 | Subplot 4 — Yeonji or Jiyeon? | Stays with Yeonji: real closeness (not the closest), and her warmth toward Yooyeon is the most visible — the subplot is about warmth reaching the wrong recipient. | 2026-12-12 |
+| Yeonji — does she notice details? | Yes: catches concrete small details and says them out loud, bluntly (like Soomin in this), while still misreading their meaning. | 2026-12-12 |
+| How Yooyeon listened to Yeonji | Let her talk until Yeonji asked for input; more leeway than most. | 2026-12-12 |
