@@ -16,7 +16,7 @@
 
 ### Vocal and Performance Role
 
-Lead vocalist — sitting below Dahyun and Jiwoo in the vocal hierarchy, and she knows it. Her specific function is the bridge: most tripleS unit title tracks give her that section, and she delivers it consistently. She shares center with Yooyeon in Rising, the only member centered in all refrains. Strong dancer without a formal designation — she ends up in center frequently anyway, her tall proportions giving her a clean line that the camera finds naturally.
+Lead vocalist — sitting below Dahyun and Jiwoo in the vocal hierarchy, and she knows it. *(Flag 2026-12-12: the group/fan consensus recorded in `worldbuilding/triples-world.md`, "The Vocalists" puts the tier just below Dahyun as Jiwoo, Shion, Kaede, Mayu, SeoAh — Chaeyeon is not in it. Her "lead vocalist" label and the bridge function may still stand as part-fitting, but where she sits needs a decision.)* Her specific function is the bridge: most tripleS unit title tracks give her that section, and she delivers it consistently. She shares center with Yooyeon in Rising, the only member centered in all refrains. Strong dancer without a formal designation — she ends up in center frequently anyway, her tall proportions giving her a clean line that the camera finds naturally.
 
 The most experienced performer in the group by a significant margin. Child actress from age four, MC, multiple idol groups before tripleS. She arrived already knowing how to work in front of a camera, how to manage a schedule, how to be professional in rooms where most people are older. That institutional knowledge is real, and the younger members have absorbed it from her in ways they may not have consciously registered.
 

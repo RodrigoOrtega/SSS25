@@ -16,7 +16,7 @@
 
 ### Vocal Role
 
-One of tripleS's two main vocalists alongside Dahyun. Before tripleS she trained at SM, JYP, YG, and FNC — more institutional exposure than most members came in with. The range is real: she has covered Dahyun's parts when needed. Not the most technically calibrated vocalist in the group by Dahyun's standard, but capable, and with a voice that carries emotional weight when she is in it.
+One of tripleS's two main vocalists alongside Dahyun. *(Clarified 2026-12-12: by group and fan consensus Dahyun is the uncontested best; Jiwoo is in the tier just below, with Shion, Kaede, Mayu and SeoAh — see `worldbuilding/triples-world.md`, "The Vocalists".)* Before tripleS she trained at SM, JYP, YG, and FNC — more institutional exposure than most members came in with. The range is real: she has covered Dahyun's parts when needed. Not the most technically calibrated vocalist in the group by Dahyun's standard, but capable, and with a voice that carries emotional weight when she is in it.
 
 ### Personality
 

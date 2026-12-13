@@ -38,11 +38,13 @@ She describes herself, self-deprecatingly, as a "cheerleader or supporting actor
 
 Away from group energy she is quieter. She likes going on walks alone while listening to music. She likes watching cat videos, sleeping, and being fed — she is the group's established foodie. She likes talking to people who actually listen back. That last detail is specific: she is not a broadcaster. She wants real exchange, not performance.
 
+**Company by preference, walks as the exception (decided 2026-12-12).** She hates doing things alone — she thrives in a lively group, reacts big, and would rather do almost anything with someone. The solitary walks with music don't contradict that; they are the one thing she does on her own, and they sit comfortably alongside the preference for company. (Cross-checked against the SSSidekick fan profile, "Big-hearted catalyst.")
+
 ---
 
 ## Role in the Group
 
-The vocal anchor. Not loudly — she does not carry it as a title or press it into rooms. But when the question of who holds the group's vocal ceiling comes up, the answer is not contested. The Aria unit made it official; the group had known it before.
+The vocal anchor. Not loudly — she does not carry it as a title or press it into rooms. But when the question of who holds the group's vocal ceiling comes up, the answer is not contested. The Aria unit made it official; the group had known it before. Fans and members both recognize her as the group's best vocalist (see `worldbuilding/triples-world.md`, "The Vocalists").
 
 Her self-deprecating register means she occupies that position without seeming to claim it. Whether she has fully internalized her own standing is a question worth holding.
 
@@ -102,6 +104,7 @@ The Kotone feeling (still pre-conscious) is an accelerant: her gravitational pul
 - Open question: Does Kaede notice the Kotone feeling? Kaede is her closest person; if anyone has picked up on it, it would be her.
 - Open question: Does Dahyun hold any feeling about not being selected for Visionary Vision, or does the logic of it (dance-focused unit, not her primary strength) fully account for it in her mind?
 - The self-deprecating "cheerleader or supporting actor" framing — worth tracking as a character note. Does she actually see herself that way, or is it a social habit? A story moment where her real standing is visible to Alex (who doesn't know what she is) could land quietly.
+- Open question: She commits to the ally haus last, after private processing. For someone who hates being alone, where does that processing happen — on her solo walks?
 - Open question: Living in the ally haus alongside Kotone — does the proximity finally surface the feeling Dahyun hasn't named? Or does she continue to inhabit it behaviorally without ever putting words to it?
 
 ---

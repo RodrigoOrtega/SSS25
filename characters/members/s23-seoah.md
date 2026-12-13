@@ -23,6 +23,7 @@
 - **Taekwondo:** Earned a 2nd-degree black belt in the youth system. Chose to forgo the 3rd-degree certification specifically to pursue idol activities — a deliberate trade-off made when she was already close to the next milestone. She committed years to the sport and stopped on purpose. Someone who makes clear choices and follows them.
 - **Horror movies:** Not scared because "the plot is always predictable." A deadpan, confident stance. She looks for the structure underneath the surface of things. She is not easily unsettled by what is supposed to be unsettling.
 - **The Nien dynamic:** She breaks things; Nien (S13) screams. A recurring documented pattern — she moves through space with unself-conscious physical confidence, without much caution about her environment. She is fully in the moment, not monitoring herself.
+- **Voice (2026-12-12):** In the group's recognized tier of strong vocalists just below Dahyun, with Jiwoo, Shion, Kaede and Mayu (see `worldbuilding/triples-world.md`, "The Vocalists").
 - **Role in the group:** TBD — expand as arc develops.
 - **Relationship with Yooyeon (pre-swap):** TBD. They share the No Same Age Line grouping (see below), which creates a specific context for their dynamic — oldest and youngest, each isolated by birth year at opposite ends.
 

@@ -29,7 +29,7 @@
 
 - **Anime:** Yumeiro Patissiere (a girl training to become a pastry chef — the food-art overlap is not incidental), Shugo Chara!, Crayon Shin-chan (specifically Whitney, an innocent and childlike archetype), Pororo (Petty). The pattern across these is soft, imaginative, food-adjacent or childhood-adjacent. She is not drawn to edge or darkness in what she watches for pleasure.
 
-- **Singing:** One of the best vocalists in the group, sitting just below Dahyun and Kaede in overall ability. The voice that reads as quiet in conversation carries clarity and control in a recording or live performance.
+- **Singing:** One of the best vocalists in the group, sitting just below Dahyun and Kaede in overall ability. *(Clarified 2026-12-12: Shion is in the tier just below Dahyun, alongside Jiwoo, Kaede, Mayu and SeoAh — see `worldbuilding/triples-world.md`, "The Vocalists".)* The voice that reads as quiet in conversation carries clarity and control in a recording or live performance.
 
 - **Background:** P NATION trainee before joining MODHAUS. Passed the audition for *My Teenage Girl* (Mnet survival show) but withdrew before filming. Attended GB Academy from May 2020 to September 2023.
 

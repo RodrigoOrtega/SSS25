@@ -67,6 +67,14 @@ Everyone in the group knows there is a set of members who are really strong danc
 
 Within a unit, the distribution happens naturally, by strengths, not by status. For Alex this matters in two ways: he walks into a dance room where several people read bodies expertly, each through a different lens; and Yooyeon had her own place in this distribution, which he doesn't know (open — see `characters/members/s05-yooyeon.md`).
 
+### The Vocalists (decided 2026-12-12)
+Unlike the dancers, the vocal side has a recognized shape — acknowledged by both the fans and the group itself:
+- **Dahyun** — the best vocalist. Uncontested, by fans and members alike. (Leader and center of Aria.)
+- **The tier just below** — good, strong vocals, a bit below Dahyun. Consensus: **Jiwoo, Shion, Kaede, Mayu, SeoAh.**
+- **The rest of the group** — with different tones and ranges; parts are fitted to what each voice does.
+
+This is recognition, not rivalry: nobody fights over it, but everyone knows it. For Alex, it means Yooyeon's voice had a known place and a known color, and his singing will be heard by people who know exactly where it should sit.
+
 ### Internal Relationships
 - Which members are closest to Yooyeon? This determines who will notice changes in "her" first.
 - Are there any notable tensions or dynamics within the group Alex would be walking into?
