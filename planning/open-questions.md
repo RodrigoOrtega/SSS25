@@ -177,8 +177,8 @@
 - Kotone is the first to discover Alex and agrees to keep the secret. Yeonji is Kotone's closest member in the group. *(Corrected 2026-12-12: Kotone's closest is Jiyeon; Yeonji is close but not the closest. Subplot 4 stays with Yeonji — decided 2026-12-12.)* Yeonji also has a warm, real relationship with Yooyeon. Kotone will be managing a secret that directly concerns someone she is closest to — while watching Yeonji give Alex's version of Yooyeon the same patient generosity she once gave the real one. Does Kotone find this unbearable? Does it accelerate her push toward telling Seoyeon, or does the closeness to Yeonji actually make her more protective of the secret (she doesn't want to hurt her)?
 
 ### Mayu
-- What is the specific texture of her relationship with Yooyeon pre-swap? Did Yooyeon lean into the maternal dynamic or resist it?
-- When she senses something wrong with Alex-as-Yooyeon, how persistent is she before it becomes a confrontation?
+- ~~Did Yooyeon lean into the maternal dynamic or resist it?~~ Leaned in (see Resolved, 2026-12-13). Still open: day-to-day texture.
+- ~~How persistent is she?~~ Very — outlasts through patience (2026-12-13).
 
 ### Ensemble tiers
 - How many arc-level characters will the story have? Not decided (the earlier "4–5" in `planning/subplots.md` was an estimate). Xinyu was considered on 2026-12-13 and **not** made arc-level; her role as one of the first to crack out of the enemy faction stands regardless.
@@ -312,3 +312,5 @@
 | Alex and art | He feels not good enough for creative work, music and lyrics included; forced to create, it comes out as frustration when the result isn't good enough. | 2026-12-13 |
 | Sohyun's production sessions after the swap | They stop on their own (Alex won't ask). One unavoidable session shows his frustration at not being good enough; Sohyun recognizes it as her own private self-doubt and keeps it to herself. Quality of his ideas stays unclear. Seed for her reckoning, never a bonding scene. Open: what forces that session, and when. | 2026-12-13 |
 | Xinyu — low-key or showstopper? | Showstopper: plays big, shameless, always acting like a diva in a funny, cute way. The shamelessness is the cover for her feelings for Sohyun, and likely how her shift out of the enemy faction shows. Not made arc-level. | 2026-12-13 |
+| Mayu and conflict | Blunt conflict drains her; sudden pressure rattles her; she outlasts through patience and stubborn care. The group-meeting "I'll be responsible" is her doing what she's worst at, visibly frightened; she is drained in the practice room after. | 2026-12-13 |
+| Mayu–Yooyeon | Close; Mayu is the second-oldest member; Yooyeon lets Mayu take care of her (like Nakyoung, an exception to her not leaning on others). Alex deflecting Mayu's care is likely what first tells Mayu something is wrong. | 2026-12-13 |
