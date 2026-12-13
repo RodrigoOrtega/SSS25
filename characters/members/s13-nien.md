@@ -77,7 +77,7 @@ The cost of this: she is in a different haus from both her closest friends. She 
 
 ## TO CONTINUE
 
-- Faction placement is unresolved — flag for evaluation when haus and faction composition are finalized. Key tension: instinct toward middle vs. loyalty pull toward enemy (Xinyu, Seoyeon).
+- ~~Faction placement is unresolved~~ Resolved: Middle B (see Faction section). The loyalty pull toward the enemy haus (Xinyu, Seoyeon) remains as texture, not as an open placement question.
 - The specific texture of what Alex fails to reproduce in the Yooyeon relationship needs to be developed as Arc 3 approaches. He'll feel the gap as general strangeness; she'll feel it as the absence of something she can't locate.
 - Seoyeon's collapse post-reveal will hit the 03z trio. How does Nien navigate being close to someone who is in active pain and also close to the person (Alex-as-Yooyeon) that Seoyeon blames? This is a story pressure point that hasn't been developed.
 - The athletic identity (running, ISAC) is noted but not yet integrated into her story texture. Whether it appears in a scene is TBD.
