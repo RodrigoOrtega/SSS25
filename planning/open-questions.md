@@ -317,3 +317,4 @@
 | Lynn and Alex | Lynn is the one relationship that is Alex's own: Yooyeon's with her was thin (full-24 comebacks too large to build one), Lynn's warmth shows one on one, and Visionary Vision is where it forms — with Alex. At the reveal she learns the person she was getting to know was the stranger. | 2026-12-13 |
 | Members' pre-MODHAUS training agencies | Don't matter for the story; conflicting details (Lynn SM vs P NATION) removed. | 2026-12-13 |
 | Yooyeon's English | Basic to intermediate: builds sentences, often trips, accented pronunciation. Alex's fluency would be noticed by others (explained away as practice); his American accent mostly wouldn't, except by Joobin. | 2026-12-13 |
+| Hayeon — words or touch? | Forward and touchy physically, within limits she respects (consent framework). Careful with words, because being called fat has hurt her; her self-love is partly built against that. Departs from the SSSidekick "sharp-tongued" reading. | 2026-12-13 |
