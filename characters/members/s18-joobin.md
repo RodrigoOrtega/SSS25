@@ -48,6 +48,7 @@
 
 ## Group Unit Context
 
+- **NXT sub-unit:** Joobin, Lynn, Hayeon, Shion — the four members who joined at the same time; Shion led it. (Added 2026-12-13 for consistency with `s20-shion.md`.)
 - **Zenith orbital unit:** Jiwoo, Soomin, Yubin, Yeonji, Hayeon, Joobin. She is the youngest in the unit. The Familyz dynamic (Jiwoo + Yubin as "parents") is embedded in her daily unit context. The Tom & Jerry dynamic with Hayeon is also internal to the unit.
 
 ---

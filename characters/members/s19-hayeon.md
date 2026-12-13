@@ -10,7 +10,7 @@
 | Nationality | South Korean |
 | Hometown | Pyeongchon-dong, Dongan-gu, Anyang, Gyeonggi-do |
 | Blood type | A |
-| Role in story | Arc 3 complication — the pinky promise scene; undecided middle (tentative) |
+| Role in story | Arc 3 complication — the pinky promise scene; Middle A post-reveal |
 | MBTI | ENTP |
 
 ---
@@ -51,7 +51,7 @@
 
 ## Group Unit Context
 
-- **NXT sub-unit:** Hayeon, Hyerin (S2), Kotone (S11), Chaeyeon (S4). Known as the most talkative member of NXT, which given that grouping is an achievement.
+- **NXT sub-unit:** Hayeon, Lynn (S17), Joobin (S18), Shion (S20) — the four members who joined tripleS at the same time; Shion was its leader. *(Corrected 2026-12-13: this line previously listed Hyerin, Kotone and Chaeyeon, which conflicted with `s20-shion.md` and `s17-lynn.md`.)* Known as the most talkative member of NXT.
 - **Zenith orbital unit:** Jiwoo, Soomin, Yubin, Yeonji, Joobin, Hayeon. **Hayeon is the unit leader** — selected by advance drawing rather than voted in, which she has called out as notable. A high-energy unit given the personalities involved.
 - **Alphie (2025 world tour unit — post-Day 0):** Yooyeon, Nien, Jiyeon, Kotone, Shion, Lynn, Chaewon, Hayeon. This unit does not exist at Day 0 but is the structural reason Hayeon and Yooyeon will eventually be grouped closely together. One of two 2007-born members in Alphie alongside Chaewon.
 
@@ -65,6 +65,9 @@ The official pairing name for Hayeon and Chaewon is **Mochiz**. They are both 20
 The quality of this friendship is almost romantic. Neither of them names it as such. Whether the not-naming is deliberate management of something they both sense, or simply how it has always been and they have never interrogated it, is ambiguous — and that ambiguity may be load-bearing. Naming it might change something neither of them wants changed. They have not lived in the same haus.
 
 *TBD: Has either of them ever gotten close to naming it? Is the not-naming conscious on both sides, or is one more aware of it than the other?*
+
+### Shion (S20) — NXT, very close
+They joined tripleS at the same time as part of NXT; Shion's file describes them as very close, bound by that shared entry point. Texture from Hayeon's side TBD — see `s20-shion.md`. *(Added 2026-12-13.)*
 
 ### Xinyu (S15) — the cat and the dog
 An official chemistry pairing: Hayeon (cat) and Xinyu (dog). Hayeon named this herself — she noticed the comparison and made it. They have performed duet covers together (a Taiwanese song, "当你 / When You") and connected via SIGNAL in December 2024. Xinyu is already on Hayeon's kissed list. The official chemistry designation formalizes a dynamic that was already present.
@@ -122,8 +125,6 @@ She will notice. She pays attention to people even when she's doing the talking.
 - **What she knows:** —
 
 ---
-
-## TO CONTINUE
 
 ## Faction (Post-Reveal)
 
