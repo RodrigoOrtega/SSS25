@@ -26,7 +26,7 @@ Alex trying to understand what happened — to him, to Yooyeon, to the question 
 
 | Tier | Count | Treatment |
 |------|-------|-----------|
-| Arc-level characters (full subplot arcs) | 4–5 | Kotone, Mayu, Seoyeon, Nakyoung (moved up 2026-12-12; arc not yet defined) — 0–1 others TBD |
+| Arc-level characters (full subplot arcs) | Not fixed | Kotone, Mayu, Seoyeon, Nakyoung (moved up 2026-12-12; arc not yet defined). *The "4–5" count that used to be here was a working estimate, not the user's decision (corrected 2026-12-13); the number of character arcs is open.* |
 | Scene-presence characters (recurring texture, no full arc) | 8–10 | Yeonji, Hayeon, Jiwoo, Hyerin, others |
 | Background members (group scenes only) | Remaining | Present, named, not developed individually |
 

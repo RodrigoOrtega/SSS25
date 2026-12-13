@@ -180,6 +180,9 @@
 - What is the specific texture of her relationship with Yooyeon pre-swap? Did Yooyeon lean into the maternal dynamic or resist it?
 - When she senses something wrong with Alex-as-Yooyeon, how persistent is she before it becomes a confrontation?
 
+### Ensemble tiers
+- How many arc-level characters will the story have? Not decided (the earlier "4–5" in `planning/subplots.md` was an estimate). Xinyu was considered on 2026-12-13 and **not** made arc-level; her role as one of the first to crack out of the enemy faction stands regardless.
+
 ### Nakyoung
 - Does the Nakyoung-Yooyeon friendship survive the reveal? The security she felt was real, but built around someone who wasn't there.
 - Which faction does she land in? **Resolved: enemy faction.** Her INFP values around authentic connection make the reveal a specific violation — she doesn't lose Yooyeon in the abstract, she loses the specific relationship she thought she had.
@@ -289,7 +292,7 @@
 | Yooyeon's patience with Soomin | Genuine, not effort: Yooyeon finds her adorable, motherly fondness, much more patience with her than with most. | 2026-12-10 |
 | Nakyoung — guarded or open? | Shyer with people she doesn't know, but not hiding — takes a while, then opens up. The group is long past that point. | 2026-12-12 |
 | Nakyoung's drive | BIBI (older sister, solo singer) is her role model; Nakyoung shines in her own way — dance. One of the best dancers; adapts choreography to headcount and who knows the dance. Lets her rearrange the dance around Alex. | 2026-12-12 |
-| Nakyoung's tier | Moved from scene-presence to arc-level. Arc not yet defined; seeds recorded in `planning/subplots.md` (subplot 7). Arc-level slots: Kotone, Mayu, Seoyeon, Nakyoung — 0–1 left. | 2026-12-12 |
+| Nakyoung's tier | Moved from scene-presence to arc-level. Arc not yet defined; seeds recorded in `planning/subplots.md` (subplot 7). Arc-level so far: Kotone, Mayu, Seoyeon, Nakyoung. (The total number of character arcs is not decided — corrected 2026-12-13.) | 2026-12-12 |
 | Yubin — loud or dry? | Often loud with the members (physical, whole-body laughter); cool attitude toward the public and fans. Yooyeon/Alex gets the loud side. | 2026-12-12 |
 | Is Yubin competitive? | Yes — tries to win, but not all-or-nothing like Seoyeon. | 2026-12-12 |
 | Kaede — loud or quiet? | Calm and fairly quiet day to day; loud in bursts on stage and mid-game. | 2026-12-12 |
@@ -308,3 +311,4 @@
 | Sohyun's lighter side | A dry, mischievous dork under the cool surface, let out very infrequently — mostly with people she feels understand her (Xinyu, Yooyeon). | 2026-12-13 |
 | Alex and art | He feels not good enough for creative work, music and lyrics included; forced to create, it comes out as frustration when the result isn't good enough. | 2026-12-13 |
 | Sohyun's production sessions after the swap | They stop on their own (Alex won't ask). One unavoidable session shows his frustration at not being good enough; Sohyun recognizes it as her own private self-doubt and keeps it to herself. Quality of his ideas stays unclear. Seed for her reckoning, never a bonding scene. Open: what forces that session, and when. | 2026-12-13 |
+| Xinyu — low-key or showstopper? | Showstopper: plays big, shameless, always acting like a diva in a funny, cute way. The shamelessness is the cover for her feelings for Sohyun, and likely how her shift out of the enemy faction shows. Not made arc-level. | 2026-12-13 |

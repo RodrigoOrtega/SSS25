@@ -26,12 +26,15 @@
 ### General Presence
 
 - **Social energy:** Golden retriever quality — she moves through rooms with easy, unself-conscious curiosity, checking in on what people are doing, plugging into what's already happening rather than commanding the space. She doesn't need to be the center of the room; she just shows up in it, interested in everything.
+- **The showstopper — a diva, played for laughs (decided 2026-12-13):** Alongside the easy curiosity, she is the member most willing to look ridiculous for a laugh. She plays big and shamelessly, and is always acting like a diva — in a funny, cute way, never cringing at looking cringe. Her theatrical bits are everywhere: the married-couple fanservice with Sohyun, calling Kotone "oppa." (This refines "doesn't need to be the center of the room": she doesn't need it, but when there's a bit to play, she plays it to the back row. Cross-checked against the SSSidekick fan profile, "Dramatic showstopper.")
+  - *The shamelessness is her cover.* The bigger and more over-the-top she plays the married couple with Sohyun, the safer the real feeling is. Nobody looks for sincerity inside a bit that is deliberately too much. Being the group's diva is exactly how she hides in plain sight.
+  - *And it is how she will crack.* Someone whose whole style is "I'll look ridiculous if it makes people laugh" can't hold a cold, serious stance for long. Her shift out of the enemy faction (she is one of the first to crack — see Role in the Reveal) may come out as a bit: the first ridiculous, diva thing she does near Alex since the reveal. Everyone in the enemy haus would know what it means.
 - **Physical affection:** Uses her height to hug members from above — wrapping around them rather than meeting them at eye level. The gesture is instinctive, not calculated. She does this broadly, not selectively. It means her specific physical warmth toward Sohyun doesn't read as obviously different from how she is with everyone else.
 - **What others think of her:** Easy to be around. The curiosity doesn't feel invasive; the warmth doesn't feel performed. The group is comfortable with her. She does not create friction.
 
 ### Emotional Register
 
-- **Crying:** Xinyu is a sympathetic crier — she cries when others cry, when people share something heavy with her, when she's moved by someone else's feeling. The mechanism is emotional porousness, not personal distress. She doesn't resist it or feel embarrassed. The group teases her out of it when they're recording or in public settings — not cruelly, just enough to snap her back, because the crying is real and can run if nobody redirects it. She takes the teasing fine.
+- **Crying:** *(Addition 2026-12-13: she also gets genuinely choked up over small kindnesses directed at her.)* Xinyu is a sympathetic crier — she cries when others cry, when people share something heavy with her, when she's moved by someone else's feeling. The mechanism is emotional porousness, not personal distress. She doesn't resist it or feel embarrassed. The group teases her out of it when they're recording or in public settings — not cruelly, just enough to snap her back, because the crying is real and can run if nobody redirects it. She takes the teasing fine.
 
 ### Relationships
 
