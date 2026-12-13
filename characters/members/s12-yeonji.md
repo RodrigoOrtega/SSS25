@@ -68,7 +68,7 @@ The initial-cold-impression she had of Yooyeon is a story asset. She calibrated 
 ## Current State
 
 - **Arc position:** Pre-story
-- **Group context (Day 0):** S12; participated in ASSEMBLE24 (May 2024), promotions recently wrapped. EVOLution unit member. Zenith orbital unit. Visionary Vision member — will be in the same unit as Alex (as Yooyeon) when announced. Lives in **Autumn haus** (Floor 3) with Chaeyeon, Soomin, Dahyun, Nien, Lynn. Pre-reveal housemate of Kotone; they are in the same space until the reshuffle.
+- **Group context (Day 0):** S12; participated in ASSEMBLE24 (May 2024), promotions recently wrapped. EVOLution unit member. Zenith orbital unit. Visionary Vision member — will be in the same unit as Alex (as Yooyeon) when announced. Lives in **Autumn haus** (Floor 3) with Chaeyeon, Soomin, Dahyun, Nien, Lynn. ~~Pre-reveal housemate of Kotone~~ *(corrected 2026-12-12: Kotone lives in Spring haus, Floor 4, with Alex; they are not housemates pre-reveal. They end up together in the ally Spring haus after the reshuffle.)*
 - **Emotional state:** —
 - **Relationship to Alex at this point:** —
 - **What she knows:** —
@@ -77,8 +77,8 @@ The initial-cold-impression she had of Yooyeon is a story asset. She calibrated 
 
 ## TO CONTINUE
 
-- The Kotone–Yeonji closeness and Kotone's discovery of Alex: Kotone will be managing a secret about someone whose unnie is Yeonji's closest member. That is a complicated position that hasn't been developed yet.
-- The fanservice non-participation: did Kotone explain her reasoning, or did Yeonji simply follow the behavior? The answer changes whether Yeonji has an articulated position on it or just a habit.
+- The Kotone–Yeonji closeness and Kotone's discovery of Alex: Kotone will be managing a secret that concerns Yeonji's warm YooYeonJi relationship. (Subplot 4 stays Kotone–Yeonji, decided 2026-12-12; Kotone is close to Yeonji but not her closest.) That is a complicated position that hasn't been developed yet.
+- The fanservice non-participation: since Kotone's evasion is playful reluctance rather than a principle (2026-12-12), what is Yeonji's own reason — the same reluctance, picked up as a habit, or something of her own?
 - The Soomin dynamic — what do two yappers actually look like together? Does one yield or do they both run?
 - Yeonji is in Visionary Vision alongside Alex-as-Yooyeon. The sustained unit proximity will test the generous misreading she's been giving him.
 

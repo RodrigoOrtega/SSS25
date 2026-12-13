@@ -115,9 +115,11 @@ After the reshuffle, Seoyeon has to leave Summer. The paperwork she files — th
 ### Autumn haus (Floor 3)
 Chaeyeon (S4), Soomin (S6), Dahyun (S10), Yeonji (S12), Nien (S13), Lynn (S17)
 
-EVOLution-heavy cluster: Chaeyeon, Dahyun, and Yeonji are all EVOLution members, with Soomin and Nien adding documented bilateral warmth (Legend pairing, Soomin + Yeonji; 999z connections, Nien). A naturally coherent haus with a lot of daily verbal energy.
+EVOLution-heavy cluster: Chaeyeon, Dahyun, and Yeonji are all EVOLution members *(correction 2026-12-12: Dahyun is LOVElution, not EVOLution; the EVOLution members here are Chaeyeon, Soomin and Yeonji)*, with Soomin and Nien adding documented bilateral warmth (Legend pairing, Soomin + Yeonji; 999z connections, Nien). A naturally coherent haus with a lot of daily verbal energy.
 
 Becomes the enemy haus post-reveal. Kotone and Yeonji — pre-reveal housemates — end up on opposite sides of the faction divide. Kotone leaves for Spring/ally; the enemy members move in. The enemy haus occupies a space that belonged to Kotone, Yeonji, Dahyun.
+
+*(Correction 2026-12-12: the paragraph above predates the current mapping. Kotone lives in **Spring** pre-reveal, not Autumn, so she and Yeonji are not housemates; and Yeonji joins the **ally** faction, so they end up on the same side. Post-reveal, Autumn's allies — Yeonji and Dahyun — move up to Spring, and Chaeyeon (Middle A), Nien and Lynn (Middle B) leave for the middle hauses; Soomin stays as Autumn becomes the enemy haus. The space the enemy haus takes over belonged to Chaeyeon, Dahyun, Yeonji, Nien and Lynn.)*
 
 ---
 
