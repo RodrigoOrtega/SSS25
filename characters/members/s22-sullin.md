@@ -9,7 +9,7 @@
 | Nationality | Thai |
 | Birthday | November 30, 2006 |
 | Height | 168 cm |
-| Role in story | Undecided middle — moves toward ally faster than most |
+| Role in story | Ally faction — third to commit, at or right after the group meeting |
 | MBTI | INFJ |
 
 ---
@@ -26,7 +26,7 @@
 
 ### Friendships
 
-- **Joobin:** The shared English communication channel makes their friendship natural — Joobin is the best English speaker in the group, and for Sullin, that ease of expression matters. Whether the friendship goes beyond that convenience into something with its own texture is TBD.
+- **Joobin (roommates):** They share a room (see `s18-joobin.md`). The shared English communication channel makes their friendship natural — Joobin is the best English speaker in the group, and for Sullin, that ease of expression matters. Whether the friendship goes beyond that convenience into something with its own texture is TBD.
 - **Lynn:** Both Moon orbital unit members. Lynn's giving quality suits someone navigating an unfamiliar language environment; their introverted alignment makes the ease between them real rather than performed.
 - **Shion:** Also Moon orbital unit, and 06z (with Lynn). Two lower-energy presences in proximity — whether the ease between them is simple or has its own specific texture is TBD. *(2026-12-13: in the AU they share Winter haus pre-reveal; Sullin is possibly in Shion's close circle.)*
 - **Kaede:** Fellow introvert in the Foreign Line. Kaede's quiet, non-pressuring presence and her own experience of navigating a foreign language context make her a natural pairing.
@@ -50,7 +50,7 @@ Sullin is part of an informal internal group that includes Kaede, Kotone, Nien, 
 
 - **The foreigner parallel:** Sullin knows — from lived experience — what it is to be inside a group without being fully of it yet. To be in the room while missing references everyone else shares. To be doing your best and still having things not land quite right. She knows what the gap between meaning and expression feels like from the inside. This gives her a specific lens on Alex's situation that most Korean members don't have access to: she recognizes the texture of not-quite-fitting because she has lived a version of it. This is not metaphor. It is structural. She does not need to be told to understand — she has her own map for it.
 - **No resentment in the parallel:** The version of this idea that doesn't belong to Sullin is the comparative one — *she worked to earn her place; he didn't.* That's not how she reads the world. The version that does belong to her is experiential: she knows what that particular kind of displacement feels like, and she recognizes it. Full stop.
-- **The English thread:** Alex is half-American and fluent in English. In proximity to Sullin (and Joobin), under enough pressure that he stops monitoring himself carefully, he may slip into English with a fluency that Yooyeon would not have had. Sullin would likely just be glad someone is keeping up with her. Joobin might notice the register is different. A minor exposure thread, but real.
+- **The English thread:** Alex is half-American and fluent in English. In proximity to Sullin (and Joobin), under enough pressure that he stops monitoring himself carefully, he may slip into English with a fluency that Yooyeon would not have had. Sullin would likely just be glad someone is keeping up with her. Joobin might notice the register is different. A minor exposure thread, but real. *(Refined 2026-12-13: Yooyeon's English was basic to intermediate; the tell that only Joobin hears is the American accent — see `s18-joobin.md`. Sullin, fluent but non-native, would notice the fluency at most, and welcome it.)*
 - **Intelligence underneath:** The puzzle-solving moment with Hayeon is a data point. She is sharper than the language barrier might suggest to people who aren't paying attention. Her INFJ pattern-recognition means she may be one of the first in the undecided group to form an independent read — not through suspicion, but through mapping.
 
 ---
@@ -67,7 +67,7 @@ Sullin is part of an informal internal group that includes Kaede, Kotone, Nien, 
 ## Current State
 
 - **Arc position:** Pre-story
-- **Group context (Day 0):** S22; participated in ASSEMBLE24 (May 2024). Currently promoting with Glow (*Inner Dance*). Moon orbital unit member. Foreign Line member.
+- **Group context (Day 0):** S22; participated in ASSEMBLE24 (May 2024). Currently promoting with Glow (*Inner Dance*). Moon orbital unit member. Foreign Line member. Lives in **Winter haus** (Floor 3) with Joobin, Hayeon, Shion, SeoAh, Jiyeon — sharing a room with Joobin; moves to the ally Spring haus after the reveal.
 - **Emotional state:** —
 - **Relationship to Alex at this point:** —
 - **What she knows:** —
