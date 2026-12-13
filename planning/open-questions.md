@@ -320,3 +320,4 @@
 | Hayeon — words or touch? | Forward and touchy physically, within limits she respects (consent framework). Careful with words, because being called fat has hurt her; her self-love is partly built against that. Departs from the SSSidekick "sharp-tongued" reading. | 2026-12-13 |
 | Shion's close circle | NXT (Lynn — closest, Hayeon, Joobin) plus Chaewon and/or Sullin. Kotone lighter: Shion admires her and wants to be closer, not roommates. Online sources don't settle individual closeness; this is the user's call. | 2026-12-13 |
 | Is Chaewon competitive? | Mildly, in a way — but her playful side keeps her from taking things seriously. No fierce streak. | 2026-12-13 |
+| Sullin's humor | Dry, well-timed one-liners, often born of language: misunderstandings, or not wanting to use many words in Korean (Kevin in *The Office*, "few word do trick"). | 2026-12-13 |
