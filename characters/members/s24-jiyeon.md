@@ -47,7 +47,7 @@ Born February 13, 2004 in Yongin, Gyeonggi-do. Her legal name is Ji Seoyeon (지
 - **Yubin (S8 — Kkaemulz):** Both are from Yongin, Gyeonggi-do. Both born in February (different years). The pairing name comes from Yubin repeatedly biting Jiyeon — Jiyeon named the pairing after it, which means she processed the dynamic with amused clarity and claimed it. She is not purely the receiver in this relationship. They share Visionary Vision and the February line with Yooyeon (all three born in February). From Jiwoo's perspective (per her profile), the Yubin–Jiyeon dynamic is one she tries not to react to. Jiyeon does not know this.
 - **Dahyun (S10), Joobin (S18), Hayeon (S19) — FLAT9:** All four trained at FLAT9 Dance & Vocal Academy before debut. The shared pre-group context is real. Its specific depth for each bilateral relationship is not documented, but they were not meeting for the first time at ASSEMBLE24.
 - **Lynn (S17):** Both in Moon orbital unit. Closeness built through proximity. No bilateral-texture documentation beyond unit co-membership — TBD whether the friendship has developed its own specific register.
-- **Relationship with Yooyeon (pre-swap):** TBD. They share the No Same Age Line (with Yeonji and Joobin), which creates a specific named context. Their interaction in daily group life before Day 0 is not deeply established.
+- **Relationship with Yooyeon (pre-swap):** TBD. They share the February Line (with Yubin — all three born in February), which creates a specific named context. *(Corrected 2026-12-13: this line said "No Same Age Line"; that group is Yooyeon, Yeonji, Joobin and SeoAh. Jiyeon has an age-mate — Kotone, 2004 — so she isn't in it.)* Their interaction in daily group life before Day 0 is not deeply established.
 
 ---
 
@@ -80,7 +80,7 @@ Born February 13, 2004 in Yongin, Gyeonggi-do. Her legal name is Ji Seoyeon (지
 ## Current State
 
 - **Arc position:** Pre-story
-- **Group context (Day 0):** S24; participated in ASSEMBLE24 (May 2024). Currently promoting with Glow (*Inner Dance*). Also selected for upcoming Visionary Vision (not yet announced). Moon orbital unit member.
+- **Group context (Day 0):** S24; participated in ASSEMBLE24 (May 2024). Currently promoting with Glow (*Inner Dance*). Also selected for upcoming Visionary Vision (not yet announced). Moon orbital unit member. Lives in **Winter haus** (Floor 3) with Joobin, Hayeon, Shion, Sullin, SeoAh.
 - **Emotional state:** —
 - **Relationship to Alex at this point:** —
 - **What she knows:** —
