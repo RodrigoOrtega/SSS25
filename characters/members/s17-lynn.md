@@ -31,7 +31,7 @@
 
 - **Dance:** Pre-selected by MODHAUS for Visionary Vision — one of only two members the company chose before fan voting opened. This is a recognition of her specific dance skill. She was identified as a cornerstone of that unit's identity. The selection was not through public vote; the company chose her.
 
-- **Background:** Trained briefly at SM Entertainment before passing MODHAUS's online audition in Japan and choosing to come to Korea in March 2023. She also trained at YA Dance Studio. The decision to choose MODHAUS was motivated by the company's enthusiasm toward her. She has a younger sister born in 2008.
+- **Background:** Passed MODHAUS's online audition in Japan and chose to come to Korea in March 2023. (Earlier-agency training details removed 2026-12-13 — they conflicted across files and don't matter for the story.) The decision to choose MODHAUS was motivated by the company's enthusiasm toward her. She has a younger sister born in 2008.
 
 ---
 
@@ -49,6 +49,10 @@
 - **Jiyeon (S24 — Moon unit, friends):** Both in Moon orbital unit — proximity built the friendship. Jiyeon is two years older than Lynn by birth year. The closeness is real; its specific texture is TBD.
 
 - **Yooyeon (S5 — thin, Visionary Vision):** Both pre-selected or selected for Visionary Vision. At Day 0, their relationship is warm but not deep — they have not had a sustained shared context that would have built something specific yet. Yooyeon is the group's informal anchor; Lynn's giving quality means there is no friction between them. But the relationship is thin in practice. Visionary Vision is where this changes: sustained rehearsal, shared creative pressure, and daily proximity in a smaller group will build something that has not yet had the chance to form. Alex inherits a relationship with Lynn that is essentially at the beginning — which means he is not failing to reproduce an established dynamic so much as failing to build one that Yooyeon would have built. The trajectory Alex closes off is more load-bearing than what he inherits.
+
+  **The one relationship that is Alex's own (decided 2026-12-13).** Lynn's warmest, most expressive side comes out one on one, in quiet conversation — not in the group, where she lets others take the mic. Yooyeon never got there with her: the full-24 comebacks they did together were too large to build a new relationship in. Visionary Vision — smaller, sustained, one-on-one moments in rehearsal — is the first context where that could happen, and by then it is Alex, not Yooyeon, who is there. So Lynn may be the only relationship in the story that belongs to Alex. With everyone else he lives inside something Yooyeon built — takes their warmth, fails it, loses it. With Lynn there was nothing to take. Whatever forms is his, even though she believes she is building it with Yooyeon.
+
+  *Her reveal has a different shape.* Others find out something of *theirs* went to a stranger. Lynn finds out the person she was getting to know *was* the stranger. What she loses isn't Yooyeon; it's the Yooyeon she had just begun to know, who never existed. That is why she drifts toward the allies fastest of Middle B: she isn't forgiving Alex for taking something — she is deciding whether to keep knowing the person she actually knew.
 
 ---
 

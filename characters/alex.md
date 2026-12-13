@@ -183,6 +183,8 @@ He registers her absence before he registers her presence. A day she has a separ
 
 The relational register of what she gives is sibling-like — not romantic, not parental, something in the texture of a sibling relationship he never actually had. His actual siblings were present in the logistical sense and unavailable in the ways that mattered. What Nakyoung gives without knowing she's giving it is warmth without the underlying calculus of who owes what. A partial version of something he never had is still more than zero.
 
+**Lynn — the one that is his own (2026-12-13).** Lynn's relationship with Yooyeon was thin; her warmth comes out one on one, and Visionary Vision is the first place that could have happened. Alex is the one who's there. With every other member he lives inside something Yooyeon built; with Lynn, whatever forms is his. See `characters/members/s17-lynn.md`.
+
 **The cost this creates.** These connections form while members believe they are directed at Yooyeon. When the reveal happens, Alex will know that something real was developing on his end while they were being misled. This specific knowledge — he started to care about people who were being deceived about who they were caring for — sits worse than the exposure itself in some ways. He cannot explain what was forming without explaining everything. He holds it alone.
 
 ---
