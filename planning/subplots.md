@@ -113,7 +113,7 @@ The stakes of each option: if Yeonji finds out at the group meeting with everyon
 
 **Open:** Which path does Kotone take? What, if anything, makes the decision for her?
 
-**Open (2026-12-12):** The subplot was built on Yeonji being Kotone's closest person. She isn't. Does the subplot still carry its weight with a real-but-lesser closeness — or should it be re-centered on Jiyeon (Kotone's actual closest; her relationship with Yooyeon is still TBD)? Not changed until decided.
+**Decided (2026-12-12): the subplot stays with Yeonji.** Yeonji is not Kotone's closest person, but the closeness is real, and the subplot's core is *watching warmth reach the wrong recipient* — Yeonji's warmth toward Yooyeon (YooYeonJi: shared food, quiet deference) is the most visible and developed of any candidate. The stakes shift slightly: Kotone is keeping the secret from a real friend, not her closest one; Yeonji, for her part, would be finding out she was kept in the dark by someone she is close to. (Jiyeon was considered and not chosen.)
 
 **Structural function:** Relational subplot; deepens Kotone's guilt arc; raises the real cost of secret-keeping beyond just Alex's survival.
 
