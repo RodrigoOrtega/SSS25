@@ -165,6 +165,7 @@
 - Does her perspective ever become accessible in any form — any trace, any evidence of what she actually felt about Seoyeon? Or does it remain permanently unknown?
 - Where is she during the swap? What is she experiencing?
 - Why did she avoid "the talk" with Seoyeon — and was avoidance her general way of handling what she couldn't resolve?
+- What was Yooyeon's earlier, unsuccessful attempt to get into a group — what, when, how far, and how she took it?
 - Does Alex ever recognize the birth-order parallel (oldest/anchor vs youngest/caretaker)? If he does, how to keep it from becoming the empathy payoff the story avoids?
 
 ### First Discoverer (identity TBD)
@@ -302,3 +303,5 @@
 | Yeonji — does she notice details? | Yes: catches concrete small details and says them out loud, bluntly (like Soomin in this), while still misreading their meaning. | 2026-12-12 |
 | How Yooyeon listened to Yeonji | Let her talk until Yeonji asked for input; more leeway than most. | 2026-12-12 |
 | Yooyeon's patience — Soomin vs Yeonji | Fond of Soomin but finds her noisy at times: after long talking, may playfully put a hand over Soomin's mouth. Doesn't do it to Yeonji, whom she lets run. Yeonji gets more room, Soomin more affection. Refines the 2026-12-10 Soomin decision. | 2026-12-12 |
+| Is Nien's brightness hiding a cost? | No — she is impulsively, genuinely happy and tries to make everyone happy. Origin unknown and not needed. Her one sadness: thinking about the day the group disbands. | 2026-12-12 |
+| Yooyeon's prior failed attempt | True: like Nien, she came to tripleS after an earlier attempt to get into a group didn't go well. Secondary in the Nien–Yooyeon relationship, but real. Details open. | 2026-12-12 |

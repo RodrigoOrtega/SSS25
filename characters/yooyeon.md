@@ -28,6 +28,12 @@
 
 ---
 
+## Before tripleS
+
+- **An earlier attempt that didn't go well (established 2026-12-12):** Before tripleS, Yooyeon tried to get into a group through an earlier attempt — a contest or audition process — and it didn't work out. She shares this with Nien (Girls Planet 999), and the connection between them over it is real, though secondary in their relationship. Details — what the attempt was, how far she got, how she took it — are open. Alex could find traces of it in her things during Arc 2.
+
+---
+
 ## Pre-Swap Private Situation
 
 > Established 2026-04-06. This is part of what Alex discovers through the Yooyeon trail (Arc 2–3) and what shapes the ending.
